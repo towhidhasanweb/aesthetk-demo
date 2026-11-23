@@ -2398,6 +2398,41 @@
           display: none;
         }
       }
+      /* Mental Health submenu */
+      nav.menu .mental-menu {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      nav.menu .mental-submenu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 20;
+        min-width: 170px;
+        padding: 8px;
+        display: none;
+        gap: 6px;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      }
+      nav.menu .mental-menu:hover > .mental-submenu,
+      nav.menu .mental-menu:focus-within > .mental-submenu {
+        display: grid;
+      }
+      nav.menu .mental-submenu a {
+        display: block;
+      }
+      @media (max-width: 1430px) {
+        nav.menu .mental-submenu {
+          position: static;
+          margin-top: 6px;
+          box-shadow: none;
+        }
+      }
     </style>
   </head>
   <body>
@@ -2596,7 +2631,13 @@
           >
           <a href="#/gp" data-route="gp">Private GP</a>
           <a href="#/womens" data-route="womens">Women's Health</a>
-          <a href="#/mental" data-route="mental">Mental Health</a>
+          <div class="mental-menu">
+            <a href="#/mental" data-route="mental">Mental Health</a>
+            <div class="mental-submenu">
+              <a href="#/mental">Adult</a>
+              <a href="#/mental#nd-main">Children</a>
+            </div>
+          </div>
           <a href="#/skin" data-route="skin">Skin &amp; Aesthetics</a>
           <a href="#/team" data-route="team">Our Team</a>
           <a href="#/pricing" data-route="pricing">Pricing</a>
@@ -4092,8 +4133,9 @@
         <div class="detail flip" id="wh-main">
           <div class="media reveal-r">
             <img
-              src="https://www.shenfieldprivategp.com/assets/img/service-menopause.webp"
+              src="dr-liliana-szittya.jpg"
               alt="Women's health clinic"
+              style="object-position: center top"
               loading="lazy"
             />
           </div>
