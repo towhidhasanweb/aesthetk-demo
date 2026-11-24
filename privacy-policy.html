@@ -108,6 +108,15 @@ nav.menu .mental-submenu{position:absolute;top:100%;left:0;z-index:20;min-width:
 nav.menu .mental-menu:hover > .mental-submenu,nav.menu .mental-menu:focus-within > .mental-submenu{display:grid}
 nav.menu .mental-submenu a{display:block}
 @media(max-width:1430px){nav.menu .mental-submenu{position:static;margin-top:6px;box-shadow:none}}
+/* Tap control for mobile Mental Health navigation. */
+nav.menu .mental-toggle{display:none}
+@media(max-width:1430px){
+  nav.menu .mental-menu{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px;align-items:center}
+  nav.menu .mental-toggle{display:block;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--bg-3);color:var(--ink);font:inherit;cursor:pointer}
+  nav.menu .mental-menu > .mental-submenu{grid-column:1/-1;display:none}
+  nav.menu .mental-menu.submenu-open > .mental-submenu{display:grid}
+  nav.menu .mental-toggle[aria-expanded="true"]{transform:rotate(180deg)}
+}
 </style>
 </head>
 <body>
@@ -117,7 +126,9 @@ nav.menu .mental-submenu a{display:block}
 <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
 </defs></svg>
 
-<div class="topstrip"><div class="track"><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a>&nbsp;&nbsp;&nbsp;<b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a></span><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a>&nbsp;&nbsp;&nbsp;<b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a></span></div></div>
+<div class="topstrip"><div class="track"><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a><b>NEW · Women’s Health with Dr Liliana Szittya</b><a href="index.html#/mental#nd-main"><b>NEW · Children’s Mental Health with Dr Mudasir Nazir</b></a><a href="index.html#/mental"><b>NEW · Adult Mental Health with Dr Afifa Qazi</b></a><a href="index.html#/womens#wh-onestop"><b>COMING SOON · Complex Gynaecology, Menopause and Fertility with Miss Srividya Seshadri</b></a></span><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a><b>NEW · Women’s Health with Dr Liliana Szittya</b><a href="index.html#/mental#nd-main"><b>NEW · Children’s Mental Health with Dr Mudasir Nazir</b></a><a href="index.html#/mental"><b>NEW · Adult Mental Health with Dr Afifa Qazi</b></a><a href="index.html#/womens#wh-onestop"><b>COMING SOON · Complex Gynaecology, Menopause and Fertility with Miss Srividya Seshadri</b></a></span></div></div>
+
+
 
 <header class="nav" id="nav">
   <div class="container nav-inner">
@@ -132,7 +143,8 @@ nav.menu .mental-submenu a{display:block}
       <a href="index.html#/womens">Women's Health</a>
       <div class="mental-menu">
             <a href="index.html#/mental">Mental Health</a>
-            <div class="mental-submenu">
+            <button type="button" class="mental-toggle" aria-label="Toggle Mental Health submenu" aria-expanded="false" aria-controls="mental-submenu" onclick="const expanded = this.getAttribute('aria-expanded') !== 'true'; this.setAttribute('aria-expanded', String(expanded)); this.parentElement.classList.toggle('submenu-open', expanded);">&#9662;</button>
+            <div class="mental-submenu" id="mental-submenu">
               <a href="index.html#/mental">Adult</a>
               <a href="index.html#/mental#nd-main">Children</a>
             </div>

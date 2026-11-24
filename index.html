@@ -2433,6 +2433,15 @@
           box-shadow: none;
         }
       }
+    /* Tap control for mobile Mental Health navigation. */
+nav.menu .mental-toggle{display:none}
+@media(max-width:1430px){
+  nav.menu .mental-menu{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px;align-items:center}
+  nav.menu .mental-toggle{display:block;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--bg-3);color:var(--ink);font:inherit;cursor:pointer}
+  nav.menu .mental-menu > .mental-submenu{grid-column:1/-1;display:none}
+  nav.menu .mental-menu.submenu-open > .mental-submenu{display:grid}
+  nav.menu .mental-toggle[aria-expanded="true"]{transform:rotate(180deg)}
+}
     </style>
   </head>
   <body>
@@ -2546,60 +2555,9 @@
     </svg>
 
     <!-- ======= TOP STRIP ======= -->
-    <div class="topstrip">
-      <div class="track">
-        <span>
-          <b
-            ><svg class="ic" aria-hidden="true"><use href="#i-med" /></svg> Dr.
-            Kannan Athreya is back in Shenfield!</b
-          >
-          Consultation — £135 · Call us: 01277 503 503
-          <b
-            ><svg class="ic" aria-hidden="true"><use href="#i-med" /></svg> Dr.
-            Kannan Athreya is back in Shenfield!</b
-          >
-          Consultation — £135 · Call us: 01277 503 503 </span
-        ><b>**NEW** Women’s Health with Dr Liliana Szittya</b>
-        <span>
-          <b
-            ><svg class="ic" aria-hidden="true"><use href="#i-med" /></svg> Dr.
-            Kannan Athreya is back in Shenfield!</b
-          >
-          Consultation — £135 · Call us: 01277 503 503
-          <b
-            ><svg class="ic" aria-hidden="true"><use href="#i-med" /></svg> Dr.
-            Kannan Athreya is back in Shenfield!</b
-          >
-          Consultation — £135 · Call us: 01277 503 503
-          <b>**NEW** Women’s Health with Dr Liliana Szittya</b>
-        </span>
-        <span>
-          <b
-            ><svg class="ic" aria-hidden="true"><use href="#i-med" /></svg> Dr.
-            Kannan Athreya is back in Shenfield!</b
-          >
-          Consultation — £135 · Call us: 01277 503 503
-          <b
-            ><svg class="ic" aria-hidden="true"><use href="#i-med" /></svg> Dr.
-            Kannan Athreya is back in Shenfield!</b
-          >
-          Consultation — £135 · Call us: 01277 503 503
-          <b>**NEW** Women’s Health with Dr Liliana Szittya</b></span
-        ><span>
-          <b
-            ><svg class="ic" aria-hidden="true"><use href="#i-med" /></svg> Dr.
-            Kannan Athreya is back in Shenfield!</b
-          >
-          Consultation — £135 · Call us: 01277 503 503
-          <b
-            ><svg class="ic" aria-hidden="true"><use href="#i-med" /></svg> Dr.
-            Kannan Athreya is back in Shenfield!</b
-          >
-          Consultation — £135 · Call us: 01277 503 503
-          <b>**NEW** Women’s Health with Dr Liliana Szittya</b>
-        </span>
-      </div>
-    </div>
+    <div class="topstrip"><div class="track"><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a><b>NEW · Women’s Health with Dr Liliana Szittya</b><a href="#/mental#nd-main"><b>NEW · Children’s Mental Health with Dr Mudasir Nazir</b></a><a href="#/mental"><b>NEW · Adult Mental Health with Dr Afifa Qazi</b></a><a href="#/womens#wh-onestop"><b>COMING SOON · Complex Gynaecology, Menopause and Fertility with Miss Srividya Seshadri</b></a></span><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a><b>NEW · Women’s Health with Dr Liliana Szittya</b><a href="#/mental#nd-main"><b>NEW · Children’s Mental Health with Dr Mudasir Nazir</b></a><a href="#/mental"><b>NEW · Adult Mental Health with Dr Afifa Qazi</b></a><a href="#/womens#wh-onestop"><b>COMING SOON · Complex Gynaecology, Menopause and Fertility with Miss Srividya Seshadri</b></a></span></div></div>
+
+
 
     <!-- ======= NAV ======= -->
     <header class="nav" id="nav">
@@ -2633,7 +2591,8 @@
           <a href="#/womens" data-route="womens">Women's Health</a>
           <div class="mental-menu">
             <a href="#/mental" data-route="mental">Mental Health</a>
-            <div class="mental-submenu">
+            <button type="button" class="mental-toggle" aria-label="Toggle Mental Health submenu" aria-expanded="false" aria-controls="mental-submenu" onclick="const expanded = this.getAttribute('aria-expanded') !== 'true'; this.setAttribute('aria-expanded', String(expanded)); this.parentElement.classList.toggle('submenu-open', expanded);">&#9662;</button>
+            <div class="mental-submenu" id="mental-submenu">
               <a href="#/mental">Adult</a>
               <a href="#/mental#nd-main">Children</a>
             </div>
@@ -2973,7 +2932,7 @@
             </a>
             <a class="snap" href="#/mental" data-anchor="mh-main">
               <div class="ph">
-                <span class="tag gp">Coming soon</span
+                <span class="tag gp">NEW</span
                 ><img
                   src="assets/img/Compass-Mental-health-Dementia.png"
                   alt="Mental health, memory and dementia"
@@ -2991,7 +2950,7 @@
             </a>
             <a class="snap" href="#/mental" data-anchor="nd-main">
               <div class="ph">
-                <span class="tag gp">Coming soon</span
+                <span class="tag gp">NEW</span
                 ><img
                   src="assets/img/family_consultation_gp_clinic_no_faces_1767990311688.webp"
                   alt="ADHD and autism assessments"
@@ -3447,8 +3406,8 @@
             </p>
             <ul class="checklist">
               <li>Skin tags &amp; warts from £300 · mole excision from £400</li>
-              <li>Cyst excision from £500 (GP) / £895 (surgeon, up to 2cm)</li>
-              <li>Lipoma excision £895 · punch biopsy £450</li>
+              <li>Cyst excision from £500 (GP) / £895 (Plastic Surgeon, up to 2cm)</li>
+              <li>Lipoma excision £895 · punch biopsy £450</li><li>Skin cancer treatment (Plastic Surgeon) from £895 · skin graft from £1,500</li>
               <li>Mole shave £450 · histology from £150</li>
             </ul>
             <div class="price-line">
@@ -4047,7 +4006,7 @@
           <div class="crumb reveal"><a href="#/">Home</a> / Women's Health</div>
           <h1 class="reveal">Women's Health &amp; Gynaecology</h1>
           <p class="sub reveal">
-            Led by Consultant Gynaecologist <b>Miss Srividya Seshadri</b> —
+            Coming soon: Consultant Gynaecologist <b>Miss Srividya Seshadri</b> will offer
             <b>one-stop clinics</b> for endometriosis, recurrent miscarriage,
             menopause, fertility and complex gynaecology, with ultrasound and
             blood tests on site, so you can be seen, scanned and have a plan in
@@ -4060,7 +4019,7 @@
               href="https://online-booking.semble.io/?token=5e6d085e959a9197e02e5d5221c11a74d50c9180"
               target="_blank"
               rel="noopener"
-              >Book Women's Health Consultation — £135</a
+              >Book GP Women's Health Consultation — £135</a
             >
           </div>
         </div>
@@ -4076,10 +4035,10 @@
             />
           </div>
           <div class="reveal-r">
-            <span class="kick orange">Consultant-led · One-stop clinics</span>
+            <span class="kick orange">COMING SOON · Consultant-led · One-stop clinics</span>
             <h2>See, scan and plan — in a single visit</h2>
             <p class="body">
-              Our women's health service is led by
+              Our forthcoming consultant women's health service will be led by
               <b>Miss Srividya Seshadri</b>, Consultant Gynaecologist and
               Sub-specialist in Reproductive Medicine &amp; Surgery, and
               Honorary Associate Professor at UCL. Rather than waiting weeks
@@ -4120,13 +4079,7 @@
               ><span class="chip">Ultrasound &amp; bloods on site</span
               ><span class="chip bl">Consultant-led</span>
             </div>
-            <a
-              class="btn btn-orange"
-              href="https://online-booking.semble.io/?token=5e6d085e959a9197e02e5d5221c11a74d50c9180"
-              target="_blank"
-              rel="noopener"
-              >Book a Consultant Clinic</a
-            >
+            <a class="btn btn-orange" href="mailto:contact@shenfieldprivategp.com">Coming Soon</a>
           </div>
         </div>
 
@@ -4235,7 +4188,7 @@
               href="https://online-booking.semble.io/?token=5e6d085e959a9197e02e5d5221c11a74d50c9180"
               target="_blank"
               rel="noopener"
-              >Coming soon</a
+              >Book Mental Health Consultation</a
             >
           </div>
         </div>
@@ -4297,7 +4250,7 @@
               </li>
             </ul>
             <div class="price-line">
-              <span class="chip hl">Initial consultation £395</span
+              <span class="chip hl">Adult initial consultation £395 · follow-up £250</span
               ><span class="chip"
                 >Specialist Memory & Cognitive Health Consultation £1,095</span
               ><span class="chip bl"
@@ -4309,7 +4262,7 @@
               href="https://online-booking.semble.io/?token=5e6d085e959a9197e02e5d5221c11a74d50c9180"
               target="_blank"
               rel="noopener"
-              >Coming soon</a
+              >Book Mental Health Consultation</a
             >
           </div>
         </div>
@@ -4441,7 +4394,7 @@
               />
             </div>
             <div class="reveal-r">
-              <span class="kick orange">CAMHS Consultant-led</span>
+              <span class="kick orange">NEW · Children’s Mental Health · CAMHS Consultant-led</span>
               <h2>ADHD &amp; Child and Adolescent Mental Health</h2>
               <p class="body">
                 Our neurodevelopmental service is led by
@@ -4478,11 +4431,6 @@
                   needs
                 </li>
                 <li>
-                  (The remaining bullets in this list — written reports,
-                  medication initiation and monitoring, face-to-face care — stay
-                  as they are.)
-                </li>
-                <li>
                   Structured information from parents, carers and school, with a
                   comprehensive written report and school recommendations
                 </li>
@@ -4495,7 +4443,7 @@
                 </li>
               </ul>
               <div class="price-line">
-                <span class="chip hl">CAMHS Consultant-led</span
+                <span class="chip hl">Children’s initial consultation £550 · follow-up £350</span
                 ><span class="chip">Face-to-face in Shenfield</span
                 ><span class="chip bl"
                   >Children, young people &amp; adults</span
@@ -4506,7 +4454,7 @@
                 href="https://online-booking.semble.io/?token=5e6d085e959a9197e02e5d5221c11a74d50c9180"
                 target="_blank"
                 rel="noopener"
-                >Coming soon</a
+                >Book Mental Health Consultation</a
               >
             </div>
           </div>
@@ -5692,6 +5640,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
                 appointment</small
               >
             </div>
+          <div class="pcard"><h5>Consultant Clinics — Coming Soon</h5><small>Complex gynaecology, menopause and fertility with Miss Srividya Seshadri. The following consultant fees apply when the service launches.</small></div><div class="pcard"><h5>Miss Seshadri — Consultation</h5><div class="amount">£300</div><small>Consultant gynaecology consultation</small></div><div class="pcard"><h5>Miss Seshadri — Follow-up</h5><div class="amount">£250</div><small>Consultant follow-up</small></div><div class="pcard"><h5>Complex Gynaecology Consultation</h5><div class="amount">£400</div><small>Complex menopause, perimenopause and premature menopause</small></div><div class="pcard"><h5>Fertility Consultation</h5><div class="amount">£300</div><small>Specialist fertility consultation</small></div><div class="pcard"><h5>Recurrent Miscarriage Package</h5><div class="amount">From £2,200</div><small>Consultation + 3D scan + sperm analysis + female blood testing</small></div><div class="pcard"><h5>PCOS (Hormonal and Non-hormonal) Package</h5><div class="amount">From £800</div><small>Consultation + blood testing + scan</small></div><div class="pcard"><h5>Pelvic Pain or Endometriosis Package</h5><div class="amount">From £550</div><small>Consultation + scan, with blood testing where indicated</small></div>
           </div>
 
           <div class="ppanel" id="pp-skin">
@@ -5882,8 +5831,16 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
               >
             </div>
             <div class="pcard">
-              <h5>Initial Psychiatric Consultation</h5>
+              <h5>Initial Psychiatric Consultation — Adult</h5>
               <div class="amount">£395</div>
+              <small
+                >75–90 min · full history, mental state examination &amp;
+                management plan</small
+              >
+            </div>
+<div class="pcard">
+              <h5>Initial Psychiatric Consultation — Children</h5>
+              <div class="amount">£550</div>
               <small
                 >75–90 min · full history, mental state examination &amp;
                 management plan</small
@@ -5932,8 +5889,16 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
               >
             </div>
             <div class="pcard">
-              <h5>Psychiatrist Follow-up</h5>
+              <h5>Psychiatrist Follow-up — Adult</h5>
               <div class="amount">£250</div>
+              <small
+                >30–60 min · supporting clinical letter or report addendum
+                £95</small
+              >
+            </div>
+<div class="pcard">
+              <h5>Psychiatrist Follow-up — Children</h5>
+              <div class="amount">£350</div>
               <small
                 >30–60 min · supporting clinical letter or report addendum
                 £95</small
@@ -5947,6 +5912,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
                 item (controlled drugs £50)</small
               >
             </div>
+
           </div>
 
           <div class="ppanel" id="pp-surg">
@@ -5966,12 +5932,12 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
               <small>Consultant Plastic Surgeon · lab analysis included</small>
             </div>
             <div class="pcard">
-              <h5>Mole Excision / Shave (Surgeon)</h5>
+              <h5>Mole Excision / Shave (Plastic Surgeon)</h5>
               <div class="amount">£450–£550</div>
               <small>Additional moles from £150 each</small>
             </div>
             <div class="pcard">
-              <h5>Cyst / Lipoma Excision (Surgeon)</h5>
+              <h5>Cyst / Lipoma Excision (Plastic Surgeon)</h5>
               <div class="amount">£895</div>
               <small>Up to 2cm · complete excision with follow-up</small>
             </div>
@@ -5980,6 +5946,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
               <div class="amount">From £150</div>
               <small>Tissue analysis with detailed pathology report</small>
             </div>
+          <div class="pcard"><h5>Skin Cancer (Plastic Surgeon)</h5><div class="amount">From £895</div><small>Treatment by a Consultant Plastic Surgeon</small></div><div class="pcard"><h5>Skin Graft (Plastic Surgeon)</h5><div class="amount">From £1,500</div><small>Procedure by a Consultant Plastic Surgeon</small></div>
           </div>
 
           <p class="sub reveal" style="margin-top: 30px">
@@ -6755,7 +6722,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
         neuro: {
           k: "Recommended for you",
           t: "ADHD &amp; Child/Adolescent Mental Health",
-          d: "CAMHS consultant-led care by Dr Mudasir Nazir, Consultant Child &amp; Adolescent Psychiatrist — ADHD diagnostic and second opinion assessment (adults £1,375, children £2,475), treatment of complex neurodevelopmental conditions, and support for anxiety, depression, OCD, tics, trauma and other mental-health needs.",
+          d: "CAMHS consultant-led care by Dr Mudasir Nazir, Consultant Child &amp; Adolescent Psychiatrist — ADHD diagnostic and second opinion assessment (adults £1,375, children £2,475), children’s initial psychiatric consultation £550 and follow-up £350, treatment of complex neurodevelopmental conditions, and support for anxiety, depression, OCD, tics, trauma and other mental-health needs.",
           m: [
             "CAMHS consultant-led",
             "Children, young people & adults",
@@ -6767,7 +6734,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
         mental: {
           k: "Recommended for you",
           t: "COMPASS — Mental Health, Memory & Capacity",
-          d: "Consultant Psychiatrist-led assessments — initial consultation £395, memory & dementia assessment £1,095, mental capacity and LPA assessments from £650 including certificate.",
+          d: "Consultant Psychiatrist-led assessments — adult initial consultation £395 and follow-up £250, children’s initial consultation £550 and follow-up £350, memory & dementia assessment £1,095, mental capacity and LPA assessments from £650 including certificate.",
           m: ["Psychiatrist-led", "Rapid access", "Transparent pricing"],
           link: "#/mental",
           anchor: "mh-main",
@@ -6775,7 +6742,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
         womens: {
           k: "Recommended for you",
           t: "Women’s Health Clinic — £135",
-          d: "GP-led specialist clinic covering menopause & HRT (extended consultation £285), contraception & coil fitting, cervical screening, in-clinic gynaecology procedures, pelvic pain and urogynaecology.",
+          d: "GP-led specialist clinic covering menopause & HRT (extended consultation £285), contraception & coil fitting, cervical screening, in-clinic gynaecology procedures, pelvic pain and urogynaecology. Coming soon with Miss Srividya Seshadri: consultation £300, follow-up £250, complex gynaecology consultation £400, fertility consultation £300. Packages: recurrent miscarriage from £2,200 (consultation, 3D scan, sperm analysis and female blood testing); PCOS from £800 (consultation, blood testing and scan); pelvic pain/endometriosis from £550 (consultation, scan and blood testing where indicated).",
           m: [
             "Consultation £135",
             "Coil fitting from £450 incl. device",
@@ -6984,7 +6951,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
             "excision",
             "biopsy",
           ],
-          a: `We remove moles, skin tags, warts, cysts and lipomas in-clinic under local anaesthetic:<ul><li>Skin tags, warts &amp; verrucae — from <b>£250</b></li><li>Mole excision — from <b>£400</b> (GP) / £550 (surgeon)</li><li>Cyst/lipoma up to 2cm — <b>£895</b> (Consultant Plastic Surgeon)</li><li>Histology from £150</li></ul><a href="#/skin" data-anchor="sk-lesions">More details</a>.`,
+          a: `We remove moles, skin tags, warts, cysts and lipomas in-clinic under local anaesthetic:<ul><li>Skin tags, warts &amp; verrucae — from <b>£250</b></li><li>Mole excision — from <b>£400</b> (GP) / £550 (Plastic Surgeon)</li><li>Cyst/lipoma up to 2cm — <b>£895</b> (Consultant Plastic Surgeon)</li><li>Skin cancer treatment (Plastic Surgeon) — from <b>£895</b></li><li>Skin graft (Plastic Surgeon) — from <b>£1,500</b></li><li>Histology from £150</li></ul><a href="#/skin" data-anchor="sk-lesions">More details</a>.`,
           c: ["Book an appointment", "Mole mapping", "Prices"],
         },
         {
@@ -7027,7 +6994,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
           a: `<b>Dr Mudasir Nazir, Consultant Child &amp; Adolescent Psychiatrist (CAMHS)</b> — Honorary Clinical Lecturer at Imperial College London:
   <ul>
     <li>ADHD diagnostic and second opinion assessment — adults <b>£1,375</b>, children <b>£2,475</b></li>
-    <li>Treatment of complex neurodevelopmental conditions</li>
+    <li>Children’s initial psychiatric consultation — <b>£550</b>; follow-up — <b>£350</b></li><li>Treatment of complex neurodevelopmental conditions</li>
     <li>Support for anxiety, depression, OCD, tics, trauma and eating disorders</li>
     <li>Support for psychosis, self-harm, emotional dysregulation and behavioural difficulties</li>
     <li>Medication initiation <b>£495</b> · titration review <b>£250</b> · stable review <b>£200</b></li>
@@ -7060,7 +7027,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
             "cognitive",
             "compass",
           ],
-          a: `<b>COMPASS</b> — our Consultant Psychiatrist-led mental health service — offers rapid access to:<ul><li><b>Adult psychiatric assessment</b> — depression, anxiety, OCD, PTSD, bipolar, personality disorders (initial consultation £395, full diagnostic assessment £795)</li><li><b>Memory &amp; dementia assessment</b> — cognitive testing with full written report (£1,095)</li><li><b>Capacity &amp; LPA</b> — mental capacity from £650, LPA from £650, testamentary from £700, COP3/PA14 from £695</li><li><b>Medico-legal reports</b> from £850 · psychiatrist follow-up £250 · GP reviews £135</li></ul><a href="#/mental">Read more</a> or call <a href="tel:01277503503">01277 503 503</a>.`,
+          a: `<b>COMPASS</b> — our Consultant Psychiatrist-led mental health service — offers rapid access to:<ul><li><b>Adult psychiatric assessment</b> — depression, anxiety, OCD, PTSD, bipolar, personality disorders (adult initial consultation £395, full diagnostic assessment £795)</li><li><b>Memory &amp; dementia assessment</b> — cognitive testing with full written report (£1,095)</li><li><b>Capacity &amp; LPA</b> — mental capacity from £650, LPA from £650, testamentary from £700, COP3/PA14 from £695</li><li><b>Medico-legal reports</b> from £850 · adult psychiatrist follow-up £250 · children’s initial consultation £550 and follow-up £350 · GP reviews £135</li></ul><a href="#/mental">Read more</a> or call <a href="tel:01277503503">01277 503 503</a>.`,
           c: ["Book an appointment", "Prices", "Contact details"],
         },
         {
@@ -7084,7 +7051,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
             "smear",
             "cervical",
           ],
-          a: `Our <b>GP-led Women's Health Clinic</b> is led by a GP with an Extended Role in Women's Health &amp; Gynaecology. Services include:<ul><li>Menopause &amp; perimenopause care — HRT counselling &amp; prescribing (incl. testosterone expertise)</li><li>Premature ovarian insufficiency</li><li>Abnormal uterine bleeding, pelvic pain &amp; urogynaecology (incl. pessary management)</li><li>Contraception — hormonal coil £550 or copper coil £450 (incl. device), implant £425, coil removal £225</li><li>Cervical screening £295 · swabs £150 · ring pessary £325</li><li>In-clinic procedures — polypectomy £550, vulval biopsy £450, Pipelle biopsy £450</li></ul>Consultation <b>£135</b> · extended menopause consultation <b>£285</b> (follow-up £185). <a href="#/womens">Read more</a>.`,
+          a: `Our <b>GP-led Women's Health Clinic</b> is led by a GP with an Extended Role in Women's Health &amp; Gynaecology. Services include:<ul><li>Menopause &amp; perimenopause care — HRT counselling &amp; prescribing (incl. testosterone expertise)</li><li>Premature ovarian insufficiency</li><li>Abnormal uterine bleeding, pelvic pain &amp; urogynaecology (incl. pessary management)</li><li>Contraception — hormonal coil £550 or copper coil £450 (incl. device), implant £425, coil removal £225</li><li>Cervical screening £295 · swabs £150 · ring pessary £325</li><li>In-clinic procedures — polypectomy £550, vulval biopsy £450, Pipelle biopsy £450</li></ul>GP consultation <b>£135</b> · extended menopause consultation <b>£285</b> (follow-up £185). Coming soon with Miss Srividya Seshadri: consultation £300, follow-up £250, complex gynaecology consultation £400, fertility consultation £300. Packages: recurrent miscarriage from £2,200 (consultation, 3D scan, sperm analysis and female blood testing); PCOS from £800 (consultation, blood testing and scan); pelvic pain/endometriosis from £550 (consultation, scan and blood testing where indicated). <a href="#/womens">Read more</a>.`,
           c: ["Book an appointment", "Prices", "Meet the doctors"],
         },
         {
