@@ -1562,6 +1562,20 @@
         display: grid;
         animation: pagein 0.45s;
       }
+      .pricing-divider {
+        grid-column: 1 / -1;
+        border-top: 1px solid var(--line);
+        margin-top: 18px;
+        padding: 28px 0 6px;
+      }
+      .pricing-divider h3 {
+        margin: 0 0 10px;
+        font-size: 1.3rem;
+      }
+      .pricing-divider p {
+        margin: 0;
+        color: var(--ink-soft);
+      }
       .pcard {
         background: var(--bg-2);
         border: 1px solid var(--line);
@@ -2555,7 +2569,7 @@ nav.menu .mental-toggle{display:none}
     </svg>
 
     <!-- ======= TOP STRIP ======= -->
-    <div class="topstrip"><div class="track"><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a><b>NEW · Women’s Health with Dr Liliana Szittya</b><a href="#/mental#nd-main"><b>NEW · Children’s Mental Health with Dr Mudasir Nazir</b></a><a href="#/mental"><b>NEW · Adult Mental Health with Dr Afifa Qazi</b></a><a href="#/womens#wh-onestop"><b>COMING SOON · Complex Gynaecology, Menopause and Fertility with Miss Srividya Seshadri</b></a></span><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a><b>NEW · Women’s Health with Dr Liliana Szittya</b><a href="#/mental#nd-main"><b>NEW · Children’s Mental Health with Dr Mudasir Nazir</b></a><a href="#/mental"><b>NEW · Adult Mental Health with Dr Afifa Qazi</b></a><a href="#/womens#wh-onestop"><b>COMING SOON · Complex Gynaecology, Menopause and Fertility with Miss Srividya Seshadri</b></a></span></div></div>
+    <div class="topstrip"><div class="track"><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a><b>NEW · Women’s Health with Dr Liliana Szittya</b><a href="#/mental#nd-main"><b>NEW · Children’s Mental Health with Dr Mudasir Nazir</b></a><a href="#/mental"><b>NEW · Adult &amp; Old Age Mental Health and Dementia care with Dr Afifa Qazi</b></a><a href="#/womens#wh-onestop"><b>COMING SOON · Complex Gynaecology, Menopause and Fertility with Miss Srividya Seshadri</b></a></span><span><b>Dr. Kannan Athreya is back in Shenfield!</b> Consultation — £135 · Call us: <a href="tel:01277503503">01277 503 503</a><b>NEW · Women’s Health with Dr Liliana Szittya</b><a href="#/mental#nd-main"><b>NEW · Children’s Mental Health with Dr Mudasir Nazir</b></a><a href="#/mental"><b>NEW · Adult &amp; Old Age Mental Health and Dementia care with Dr Afifa Qazi</b></a><a href="#/womens#wh-onestop"><b>COMING SOON · Complex Gynaecology, Menopause and Fertility with Miss Srividya Seshadri</b></a></span></div></div>
 
 
 
@@ -5640,7 +5654,11 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
                 appointment</small
               >
             </div>
-          <div class="pcard"><h5>Consultant Clinics — Coming Soon</h5><small>Complex gynaecology, menopause and fertility with Miss Srividya Seshadri. The following consultant fees apply when the service launches.</small></div><div class="pcard"><h5>Miss Seshadri — Consultation</h5><div class="amount">£300</div><small>Consultant gynaecology consultation</small></div><div class="pcard"><h5>Miss Seshadri — Follow-up</h5><div class="amount">£250</div><small>Consultant follow-up</small></div><div class="pcard"><h5>Complex Gynaecology Consultation</h5><div class="amount">£400</div><small>Complex menopause, perimenopause and premature menopause</small></div><div class="pcard"><h5>Fertility Consultation</h5><div class="amount">£300</div><small>Specialist fertility consultation</small></div><div class="pcard"><h5>Recurrent Miscarriage Package</h5><div class="amount">From £2,200</div><small>Consultation + 3D scan + sperm analysis + female blood testing</small></div><div class="pcard"><h5>PCOS (Hormonal and Non-hormonal) Package</h5><div class="amount">From £800</div><small>Consultation + blood testing + scan</small></div><div class="pcard"><h5>Pelvic Pain or Endometriosis Package</h5><div class="amount">From £550</div><small>Consultation + scan, with blood testing where indicated</small></div>
+          <header class="pricing-divider">
+              <h3>Consultant Clinics — Coming Soon</h3>
+              <p>Complex gynaecology, menopause and fertility with Miss Srividya Seshadri. The following consultant fees apply when the service launches.</p>
+            </header>
+            <div class="pcard"><h5>Miss Seshadri — Consultation</h5><div class="amount">£300</div><small>Consultant gynaecology consultation</small></div><div class="pcard"><h5>Miss Seshadri — Follow-up</h5><div class="amount">£250</div><small>Consultant follow-up</small></div><div class="pcard"><h5>Complex Gynaecology Consultation</h5><div class="amount">£400</div><small>Complex menopause, perimenopause and premature menopause</small></div><div class="pcard"><h5>Fertility Consultation</h5><div class="amount">£300</div><small>Specialist fertility consultation</small></div><div class="pcard"><h5>Recurrent Miscarriage Package</h5><div class="amount">From £2,200</div><small>Consultation + 3D scan + sperm analysis + female blood testing</small></div><div class="pcard"><h5>PCOS (Hormonal and Non-hormonal) Package</h5><div class="amount">From £800</div><small>Consultation + blood testing + scan</small></div><div class="pcard"><h5>Pelvic Pain or Endometriosis Package</h5><div class="amount">From £550</div><small>Consultation + scan, with blood testing where indicated</small></div>
           </div>
 
           <div class="ppanel" id="pp-skin">
@@ -5802,7 +5820,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
           <div class="ppanel" id="pp-mh">
             <div class="pcard">
               <h5>Adult ADHD Diagnostic Assessment</h5>
-              <div class="amount">£1,375</div>
+              <div class="amount">£1,875</div>
               <small
                 >CAMHS consultant-led · full clinical assessment &amp; written
                 report</small
@@ -6722,7 +6740,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
         neuro: {
           k: "Recommended for you",
           t: "ADHD &amp; Child/Adolescent Mental Health",
-          d: "CAMHS consultant-led care by Dr Mudasir Nazir, Consultant Child &amp; Adolescent Psychiatrist — ADHD diagnostic and second opinion assessment (adults £1,375, children £2,475), children’s initial psychiatric consultation £550 and follow-up £350, treatment of complex neurodevelopmental conditions, and support for anxiety, depression, OCD, tics, trauma and other mental-health needs.",
+          d: "CAMHS consultant-led care by Dr Mudasir Nazir, Consultant Child &amp; Adolescent Psychiatrist — ADHD diagnostic and second opinion assessment (adults £1,875, children £2,475), children’s initial psychiatric consultation £550 and follow-up £350, treatment of complex neurodevelopmental conditions, and support for anxiety, depression, OCD, tics, trauma and other mental-health needs.",
           m: [
             "CAMHS consultant-led",
             "Children, young people & adults",
@@ -6993,7 +7011,7 @@ and other complex or overlapping mental-health needs.</p><p>His clinical approac
           ],
           a: `<b>Dr Mudasir Nazir, Consultant Child &amp; Adolescent Psychiatrist (CAMHS)</b> — Honorary Clinical Lecturer at Imperial College London:
   <ul>
-    <li>ADHD diagnostic and second opinion assessment — adults <b>£1,375</b>, children <b>£2,475</b></li>
+    <li>ADHD diagnostic and second opinion assessment — adults <b>£1,875</b>, children <b>£2,475</b></li>
     <li>Children’s initial psychiatric consultation — <b>£550</b>; follow-up — <b>£350</b></li><li>Treatment of complex neurodevelopmental conditions</li>
     <li>Support for anxiety, depression, OCD, tics, trauma and eating disorders</li>
     <li>Support for psychosis, self-harm, emotional dysregulation and behavioural difficulties</li>
