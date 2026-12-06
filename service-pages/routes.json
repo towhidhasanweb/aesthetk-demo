@@ -1,0 +1,473 @@
+{
+  "home": {
+    "path": "/",
+    "title": "Private GP in Brentwood & Shenfield | Shenfield Private GP | Aesthetk by Dr K",
+    "desc": "Private GP appointments from £135 in Shenfield, Brentwood — same-day slots, children seen, no referral needed. Plus mole mapping, dermatology, women's health, ADHD, memory & heart tests."
+  },
+  "gp": {
+    "path": "/private-gp-brentwood/",
+    "title": "Private GP in Brentwood & Shenfield — £135, Same-Day Appointments",
+    "desc": "Private GP appointments in Brentwood and Shenfield for £135. Same-day slots, children seen, insurance invoices, letters to your NHS GP. No registration or referral needed."
+  },
+  "skin": {
+    "path": "/skin-clinic-brentwood/",
+    "title": "Skin Clinic in Brentwood — Dermatology, Mole Mapping & Aesthetics",
+    "desc": "Doctor-led skin clinic in Brentwood and Shenfield: dermatology, digital mole mapping, mole and lesion removal, acne, eczema and psoriasis, and doctor-led aesthetics."
+  },
+  "womens": {
+    "path": "/womens-health-essex/",
+    "title": "Women's Health & Gynaecology in Essex | Consultant-Led, Shenfield",
+    "desc": "Consultant-led women's health in Shenfield, Brentwood. One-stop clinics for endometriosis, miscarriage, menopause, fertility and complex gynaecology, with ultrasound and bloods on site."
+  },
+  "mental": {
+    "path": "/mental-health-essex/",
+    "title": "Private Mental Health, Memory & ADHD Clinic in Essex | COMPASS",
+    "desc": "Consultant psychiatrist-led mental health service in Shenfield, Brentwood: psychiatric assessment, memory and dementia, ADHD, and mental capacity and Court of Protection reports."
+  },
+  "cardiology": {
+    "path": "/cardiology-essex/",
+    "title": "Cardiology Diagnostics in Essex — ECG, Echo, Holter | Shenfield",
+    "desc": "Hospital-grade cardiac diagnostics in Shenfield, Brentwood by a BSE-accredited cardiac physiologist — ECG, echocardiography, Holter and 24-hour blood pressure monitoring."
+  },
+  "corporate": {
+    "path": "/corporate-health-checks/",
+    "title": "Corporate Medicals & Employee Health Checks in Essex",
+    "desc": "GP-led corporate medicals for Essex employers, with digital mole mapping included — the skin health check most workplace programmes miss. Packages tailored to your team."
+  },
+  "pricing": {
+    "path": "/prices/",
+    "title": "Prices — Private GP, Skin, Women’s Health & Mental Health | Shenfield",
+    "desc": "Full, transparent price list: GP consultation £135, mole mapping £350, menopause £285, ADHD from £1,875, memory assessment £1,095, ECG £100 and more."
+  },
+  "team": {
+    "path": "/our-team/",
+    "title": "Our Doctors & Team | Shenfield Private GP | Aesthetk by Dr K",
+    "desc": "Meet our clinicians: GPs, a consultant gynaecologist, consultant psychiatrists, a consultant plastic surgeon, a dermatology GPwSI and a BSE-accredited cardiac physiologist."
+  },
+  "careers": {
+    "path": "/join-our-team/",
+    "title": "Careers — Join Our Team | Shenfield Private GP",
+    "desc": "We are always looking for enthusiastic GPs to join our expanding team in Shenfield, Brentwood, along with aesthetic practitioners, nurses and practice staff."
+  },
+  "contact": {
+    "path": "/contact/",
+    "title": "Contact & Opening Hours | Shenfield Private GP, Brentwood",
+    "desc": "First Floor, 40 Hutton Road, Shenfield, Brentwood CM15 8LB. Call 01277 503 503. Open Monday to Friday 8am–6pm and Saturday 9am–1pm."
+  },
+  "molemapping": {
+    "path": "/mole-mapping-essex/",
+    "title": "Digital Mole Mapping in Essex — £350 | Shenfield Private GP",
+    "desc": "Digital full-body mole mapping in Shenfield, Brentwood — £350, performed by Dr K, an international academic expert in dermoscopy. No GP referral needed.",
+    "faq": [
+      [
+        "How much does mole mapping cost?",
+        "Digital full-body mole mapping is £350 at our Shenfield clinic, including the same-visit review and written report. A non-digital full-body mole screening is £250, and a single mole check is £135."
+      ],
+      [
+        "What is the difference between a mole check and mole mapping?",
+        "A mole check is a clinical examination of your skin using dermoscopy at a single point in time (£135 for one mole, £250 for a full-body screening). Mole mapping adds high-resolution total-body photography, creating a permanent baseline so future visits can detect change — which is what matters most in early melanoma detection."
+      ],
+      [
+        "Is mole mapping worth it if I have lots of moles?",
+        "Yes — mole mapping is most valuable for people with many moles, atypical moles, fair skin, a history of sunburn or a family history of melanoma. With a large number of moles it is very difficult to detect change by eye; photographic comparison makes it objective."
+      ],
+      [
+        "How quickly can I be seen?",
+        "We usually offer mole mapping appointments within the same week. If you have a mole you are worried about right now, call 01277 503 503 and we will try to see you sooner."
+      ],
+      [
+        "What happens if a mole looks suspicious?",
+        "Dr K reviews the images with you in the same visit. If a lesion needs removing we can usually arrange this at the clinic, with histology; if it needs urgent specialist care we provide a written report for NHS or private referral the same day."
+      ]
+    ]
+  },
+  "molecheck": {
+    "path": "/mole-check-brentwood/",
+    "title": "Mole Check in Brentwood — £135 | Skin Cancer Checks, Shenfield",
+    "desc": "Private mole check in Brentwood from £135, or a full-body skin cancer check for £250. Expert dermoscopy, same-week appointments, no GP referral needed.",
+    "faq": [
+      [
+        "How much does a private mole check cost?",
+        "A single mole check is £135 and a full-body mole screening is £250 at our Shenfield clinic, near Brentwood. Digital full-body mole mapping, which photographs and maps every mole for future comparison, is £350."
+      ],
+      [
+        "How fast can I get a worrying mole checked privately in Essex?",
+        "We usually see patients within the same week, and often sooner for an urgent concern. Call 01277 503 503 or book online — no GP referral is needed."
+      ],
+      [
+        "What are the warning signs of skin cancer?",
+        "Use the ABCDE rule: asymmetry, irregular borders, uneven colour, diameter over 6mm, and evolution (any change). Also check for a mole that itches, bleeds, crusts or will not heal, or one that simply looks different from your others."
+      ],
+      [
+        "Do you check children’s moles?",
+        "Yes. We see children as well as adults, and will always tell you honestly when a mole needs nothing more than reassurance."
+      ],
+      [
+        "When will I get my results?",
+        "Immediately — your doctor examines the mole with you and explains the findings during the appointment. If a sample is sent for histology, those results usually follow within 7–10 days."
+      ]
+    ]
+  },
+  "moleremoval": {
+    "path": "/mole-removal-essex/",
+    "title": "Mole, Skin Tag & Cyst Removal in Essex | From £250, Shenfield",
+    "desc": "Doctor-led mole, skin tag, cyst and lipoma removal in Shenfield, Brentwood. Skin tags from £250, mole excision from £400, cyst and lipoma £895. Histology available.",
+    "faq": [
+      [
+        "How much does mole removal cost in the UK?",
+        "At our Shenfield clinic, mole excision starts at £400 with a GP or £550 with a Consultant Plastic Surgeon, and a mole shave is £450. Skin tags and warts start at £250. Histology, where needed, is from £150."
+      ],
+      [
+        "Will mole removal leave a scar?",
+        "Any removal leaves some mark, but technique makes a real difference. Shave removal usually leaves a small flat pale area; excision leaves a fine line. Our surgeon closes wounds with the cosmetic outcome in mind, and we will tell you honestly what to expect before you decide."
+      ],
+      [
+        "Should a removed mole be sent for testing?",
+        "If there is any clinical reason to check the tissue, yes — and we will say so. Histology is from £150. We do not remove a suspicious lesion without testing it."
+      ],
+      [
+        "Is this lump a lipoma or a cyst?",
+        "Both are common benign lumps. A lipoma is a soft, mobile fatty lump under the skin; a sebaceous cyst sits within the skin and often has a small central punctum. A clinical examination will usually distinguish them — and both can be removed here, from £895 with our Consultant Plastic Surgeon."
+      ],
+      [
+        "Can I have a skin tag removed on the same day?",
+        "Often yes, for straightforward skin tags. We will always examine the lesion first to confirm that removal is appropriate."
+      ]
+    ]
+  },
+  "skintag": {
+    "path": "/skin-tag-removal-brentwood/",
+    "title": "Skin Tag Removal in Brentwood — From £250 | Doctor-Led",
+    "desc": "Doctor-led skin tag removal in Brentwood and Shenfield from £250. Examined with dermoscopy first, removed under local anaesthetic, histology available if needed.",
+    "faq": [
+      [
+        "How much does it cost to have a skin tag removed privately near me?",
+        "Skin tag removal starts at £250 at our clinic in Shenfield, a few minutes from Brentwood. The exact fee depends on the number and site of the lesions, and is confirmed before anything is done."
+      ],
+      [
+        "Why shouldn’t I remove a skin tag at home?",
+        "Home removal risks infection, bleeding and scarring — and, more importantly, means a lesion that is not actually a skin tag goes unexamined. Some early skin cancers can resemble benign lumps."
+      ],
+      [
+        "Does skin tag removal hurt?",
+        "A small injection of local anaesthetic stings briefly; after that the area is numb and the removal itself is painless."
+      ],
+      [
+        "How long does it take to heal?",
+        "Most sites heal within one to two weeks. You will be given written aftercare advice and can contact us with any concerns."
+      ]
+    ]
+  },
+  "menopause": {
+    "path": "/menopause-clinic-brentwood/",
+    "title": "Menopause Clinic in Brentwood — HRT & Testosterone | Shenfield",
+    "desc": "Private menopause clinic in Brentwood and Shenfield. Extended 45–60 minute consultation £285, follow-up £185. HRT and testosterone prescribing.",
+    "faq": [
+      [
+        "How much is a private menopause clinic appointment near Brentwood?",
+        "An extended menopause consultation of 45–60 minutes is £285 at our Shenfield clinic, with follow-up appointments at £185. Repeat prescriptions are £25 per item, and free when issued during an appointment."
+      ],
+      [
+        "Do I need a blood test to start HRT?",
+        "Usually not. For women over 45 with typical symptoms, menopause is diagnosed clinically and blood tests are often unhelpful. Blood tests do matter if you are under 45, if the picture is unclear, or to monitor testosterone — and we can take them here."
+      ],
+      [
+        "Can women get testosterone privately?",
+        "Yes. Testosterone is not currently licensed for women in the UK but is prescribed off-label by menopause specialists for persistent low libido, and some women also report benefits for energy and concentration. We will discuss the evidence, the monitoring required and the costs honestly before prescribing."
+      ],
+      [
+        "Are my symptoms perimenopause?",
+        "Perimenopause can begin in your early 40s — or earlier — while periods are still regular. Disrupted sleep, anxiety, brain fog, joint aches, heavier or erratic periods and reduced tolerance of stress are all common. An extended consultation gives time to work through the whole picture rather than one symptom."
+      ],
+      [
+        "Can you take over my HRT if I started it elsewhere?",
+        "Yes. Bring your current prescription and any recent results and we will review your regimen, adjust it if needed and continue your care."
+      ]
+    ]
+  },
+  "adhd": {
+    "path": "/adhd-assessment-essex/",
+    "title": "Private ADHD Assessment in Essex — Face-to-Face, Consultant-Led",
+    "desc": "Private ADHD assessment in Essex — adults £1,875, children and young people £2,475. Face-to-face, CAMHS consultant-led, with medication initiation and reviews.",
+    "faq": [
+      [
+        "How much does a private ADHD assessment cost in total?",
+        "The assessment itself is £1,875 for adults and £2,475 for children and young people. If medication is appropriate, initiation is £495 and titration reviews are £250 each — most people need two or three during titration — then stable reviews at £200, usually every 6–12 months. Private prescriptions for controlled drugs are £50 per item. We set out your likely first-year cost in writing before you commit."
+      ],
+      [
+        "Should I use Right to Choose or pay privately?",
+        "Right to Choose lets you ask your NHS GP to refer you to an approved independent provider at no cost to you — waits vary but are often many months, and most providers assess remotely. Paying privately is faster and face to face. We will not pretend one suits everyone: if Right to Choose is right for you, we will say so."
+      ],
+      [
+        "Will my GP prescribe after a private diagnosis?",
+        "Sometimes — but it cannot be promised. Some Essex practices have withdrawn from ADHD shared-care agreements, so your GP may decline. We maintain our own private prescribing and monitoring pathway so your treatment continues either way."
+      ],
+      [
+        "Where can I get a face-to-face ADHD assessment in Essex?",
+        "Here, at First Floor, 40 Hutton Road, Shenfield, Brentwood CM15 8LB — about two minutes from Shenfield station, with direct trains from London."
+      ],
+      [
+        "Do you assess children?",
+        "Yes. Children and young people are assessed by Dr Nazir, a Consultant Child & Adolescent Psychiatrist, with structured information gathered from parents or carers and from school."
+      ]
+    ]
+  },
+  "psychiatrist": {
+    "path": "/private-psychiatrist-essex/",
+    "title": "Private Psychiatrist in Brentwood & Essex | From £395",
+    "desc": "See a Consultant Psychiatrist privately in Shenfield, Brentwood. Initial consultation £395 for 75–90 minutes, in person, no GP referral needed.",
+    "faq": [
+      [
+        "How much is a private psychiatrist in Essex?",
+        "An initial consultation with our Consultant Psychiatrist is £395 for 75–90 minutes. A full diagnostic assessment with a written report is £795, and follow-up appointments are £250. Local Essex clinics typically charge £250–£350 and London clinics £425–£775."
+      ],
+      [
+        "Do I need a referral to see a private psychiatrist?",
+        "No. You can book directly. If you would like us to write to your NHS GP afterwards we are happy to, with your consent."
+      ],
+      [
+        "How soon can I be seen?",
+        "We usually offer appointments within one to two weeks. If you are in crisis, please contact your GP, NHS 111 or, in an emergency, 999 — we are not an emergency service."
+      ],
+      [
+        "Can you prescribe medication?",
+        "Yes. Medication can be initiated and reviewed by the consultant, with private prescriptions issued by our GPs between appointments (£25 per item, £50 for controlled drugs) and physical health monitoring carried out on site."
+      ]
+    ]
+  },
+  "memory": {
+    "path": "/memory-assessment-essex/",
+    "title": "Private Memory & Dementia Assessment in Essex — £1,095",
+    "desc": "Private memory and dementia assessment in Shenfield, Brentwood — £1,095, consultant psychiatrist-led, with cognitive testing and a full written report. No referral needed.",
+    "faq": [
+      [
+        "How do I get a private dementia assessment for my mum or dad?",
+        "You can book directly — no GP referral is needed. The assessment is £1,095 and includes cognitive testing, a full clinical assessment and a written diagnostic report. Family members are encouraged to attend, as their account of day-to-day changes is a valuable part of the assessment."
+      ],
+      [
+        "How long is the NHS memory clinic wait?",
+        "Waits vary considerably across Mid and South Essex and can run to many months from referral to diagnosis. A private assessment is usually arranged within one to two weeks."
+      ],
+      [
+        "Is forgetfulness normal ageing or dementia?",
+        "Forgetting a name and recalling it later is common at any age. More concerning signs include repeating questions within a short period, difficulty with familiar tasks, getting lost in known places, struggling to follow conversation, and changes in mood or personality. If in doubt, an assessment is the way to know."
+      ],
+      [
+        "What tests are used?",
+        "Validated cognitive tools such as ACE-III, MoCA and MMSE, alongside a detailed clinical and medical history, a review of medication, and blood tests where indicated to exclude reversible causes."
+      ],
+      [
+        "What does the family receive afterwards?",
+        "A full written diagnostic report explaining the findings, the diagnosis where one is made, what it means in practice, treatment options and recommendations for support and follow-up."
+      ]
+    ]
+  },
+  "capacity": {
+    "path": "/mental-capacity-assessment/",
+    "title": "Mental Capacity & Testamentary Capacity Assessments | From £650",
+    "desc": "Consultant psychiatrist-led mental capacity assessments in Essex from £650. LPA certificates, testamentary capacity, COP3/PA14 Court of Protection reports and medico-legal opinions.",
+    "faq": [
+      [
+        "Who can carry out a testamentary capacity assessment?",
+        "A doctor with appropriate expertise — commonly a consultant psychiatrist, particularly where there is any cognitive impairment. Ours are undertaken by a Consultant Psychiatrist and assessed against the Banks v Goodfellow criteria, from £700, with a formal written opinion for the instructing solicitor."
+      ],
+      [
+        "How much is a capacity assessment for a lasting power of attorney?",
+        "An LPA capacity assessment and certificate is from £650, including the required certification and a written report."
+      ],
+      [
+        "Who fills in the COP3 form?",
+        "The COP3 (Assessment of Capacity) form must be completed by a suitably qualified professional — often a psychiatrist, GP or social worker. We complete COP3 and PA14 reports from £695."
+      ],
+      [
+        "What is the golden rule for wills?",
+        "Where a will is made by someone who is elderly or seriously unwell, the “golden rule” advises that a medical practitioner assess capacity and record their findings at the time the will is made. It is not a legal requirement, but it protects the will against later challenge."
+      ],
+      [
+        "How do solicitors instruct you?",
+        "Email contact@shenfieldprivategp.com or call 01277 503 503 with the decision in question and any relevant background. We confirm the fee, timescale and requirements before proceeding, and invoice your firm directly."
+      ]
+    ]
+  },
+  "healthcheck": {
+    "path": "/health-check-essex/",
+    "title": "Private Health Check in Essex — Well Man £900, Well Woman £875",
+    "desc": "Comprehensive private health checks in Shenfield, Brentwood. Well Man £900, Well Woman £875 — full blood panel, ECG, examination and a detailed report with a doctor.",
+    "faq": [
+      [
+        "Is a private health check worth it?",
+        "It depends what you want from it. A budget screening tells you your numbers; a doctor-led assessment tells you what they mean for you, and what to change. Ours costs more than a one-hour supermarket-style check because it includes a comprehensive blood panel, a full examination and unhurried time with a doctor who will follow up on anything abnormal."
+      ],
+      [
+        "What is included in a Well Woman check?",
+        "A full clinical examination, comprehensive blood panel including thyroid and hormonal evaluation, blood pressure and cardiovascular assessment, lifestyle review and a detailed written report, plus time to discuss anything that concerns you. £875."
+      ],
+      [
+        "What is included in a Well Man check?",
+        "A full clinical examination, comprehensive blood panel including prostate (PSA) and cholesterol, cardiovascular screening with ECG, lifestyle review and a detailed written report. £900."
+      ],
+      [
+        "Can I add a skin check?",
+        "Yes — and we would encourage it. Digital full-body mole mapping can be added for £350. Most health screening packages do not examine the skin at all, despite skin cancer being one of the most common cancers in the UK."
+      ],
+      [
+        "How long does it take and when do I get results?",
+        "Allow around 90 minutes for the appointment. Blood results are usually back within a few days, and your written report follows with a discussion of anything that needs action."
+      ]
+    ]
+  },
+  "heart": {
+    "path": "/heart-tests-essex/",
+    "title": "Private Heart Tests in Essex — ECG £100, Echo £390, Holter £280",
+    "desc": "Private cardiology diagnostics in Shenfield, Brentwood — resting ECG £100, 24-hour blood pressure £250, Holter monitor £280, echocardiogram £390. No referral needed.",
+    "faq": [
+      [
+        "Where can I get a 24-hour blood pressure monitor privately near me?",
+        "At our Shenfield clinic, near Brentwood. A 24-hour ambulatory blood pressure monitor is £250, fitted here and returned the next day, with analysis and a written report. No referral is needed."
+      ],
+      [
+        "How long does a Holter test take?",
+        "The monitor is fitted in about 15 minutes and worn for 24 or 48 hours while you go about your normal day. It costs £280 including analysis and a written report."
+      ],
+      [
+        "What does an ECG show?",
+        "A resting ECG records the heart’s electrical activity and can show rhythm disturbances, evidence of previous damage, and changes suggesting strain on the heart. It is quick and painless — £100 here, with interpretation included."
+      ],
+      [
+        "Do I need a referral for an echocardiogram?",
+        "No. An echocardiogram — an ultrasound scan of the heart’s structure, valves and pumping function — is £390 and can be booked directly."
+      ],
+      [
+        "Should I get my palpitations checked?",
+        "Palpitations are often harmless, but worth investigating if they are frequent or prolonged, come with chest pain, breathlessness or blackouts, or if you have a family history of heart disease. A resting ECG plus a Holter monitor will usually give the answer."
+      ]
+    ]
+  },
+  "weight": {
+    "path": "/weight-loss-injections-brentwood/",
+    "title": "Weight Loss Injections in Brentwood — Mounjaro & Wegovy, Doctor-Led",
+    "desc": "Doctor-led weight loss injections in Shenfield, Brentwood. Consultation £135, with Mounjaro and Wegovy prescribed and monitored in person — not an online pharmacy.",
+    "faq": [
+      [
+        "How much does Mounjaro cost a month including the doctor?",
+        "The medication cost depends on your dose, and the pen is charged separately from your consultation (£135). We give you the full monthly figure — medication plus reviews — in writing before you start, so there are no surprises."
+      ],
+      [
+        "Mounjaro or Wegovy — which is better?",
+        "Both reduce appetite and support weight loss. Trial data suggests tirzepatide (Mounjaro) produces greater average weight loss, but tolerance, side effects, cost and availability differ between individuals. Your doctor will go through which suits your health history."
+      ],
+      [
+        "Is it safer to get injections from a doctor than online?",
+        "The medication is the same; the supervision is not. We examine you, check bloods, confirm the diagnosis and monitor for side effects in person — and we will decline to prescribe where it is not clinically appropriate, which a questionnaire cannot do."
+      ],
+      [
+        "Am I eligible?",
+        "Generally, adults with a BMI over 30, or over 27 with a weight-related condition such as type 2 diabetes, high blood pressure or sleep apnoea. Our online BMI checker gives a quick guide, but the consultation decides."
+      ],
+      [
+        "What happens when I stop?",
+        "Appetite usually returns and some weight regain is common without a maintenance plan. We discuss this from the outset and work on the lifestyle changes that make results last."
+      ]
+    ]
+  },
+  "earwax": {
+    "path": "/ear-wax-removal-brentwood/",
+    "title": "Ear Wax Removal in Brentwood — Microsuction £65 | Shenfield",
+    "desc": "Private ear wax removal by microsuction in Shenfield, Brentwood — £65 plus consultation, both ears if needed, with a hearing check and examination by a GP.",
+    "faq": [
+      [
+        "How much does ear wax removal cost?",
+        "Microsuction is £65 in addition to the consultation fee (£135), covering both ears if required, with an examination and hearing check included."
+      ],
+      [
+        "Microsuction or syringing — which is better?",
+        "Microsuction is generally preferred. It uses gentle suction under direct vision rather than flushing water into the ear, which makes it safer and more comfortable, and it is the only option if you have a perforated eardrum, grommets or a history of ear surgery."
+      ],
+      [
+        "Does it hurt?",
+        "It is not usually painful. The suction is noisy, and some people find it briefly ticklish or odd, but discomfort is uncommon."
+      ],
+      [
+        "Should I use drops first?",
+        "Softening drops such as olive oil for three to five days beforehand can make removal easier, especially if the wax is hard — though it is not always necessary."
+      ]
+    ]
+  },
+  "smear": {
+    "path": "/private-smear-test-essex/",
+    "title": "Private Smear Test in Essex — £295 Including HPV Testing",
+    "desc": "Private smear test in Shenfield, Brentwood — £295 including HPV testing, with a female doctor, no waiting list and results explained personally.",
+    "faq": [
+      [
+        "How much is a private smear test?",
+        "A private smear test including HPV testing is £295 at our Shenfield clinic — there is no separate consultation fee on top."
+      ],
+      [
+        "Can I have a smear test before my NHS invitation is due?",
+        "Yes. Privately you can be screened whenever you choose, including between NHS invitations or before your first one."
+      ],
+      [
+        "Will a female doctor do the test?",
+        "Yes — cervical screening is carried out by Dr Liliana Szittya, and a chaperone is available if you would like one."
+      ],
+      [
+        "How long do results take?",
+        "Usually around a week to ten days. We contact you personally with the result and explain what it means, rather than sending a letter without context."
+      ]
+    ]
+  },
+  "gpessex": {
+    "path": "/private-gp-essex/",
+    "title": "Private GP in Essex — £135, Same-Day Appointments | Shenfield",
+    "desc": "Private GP appointments across Essex from our Shenfield clinic — £135, same-day slots, children seen, no registration or referral needed. Serving Brentwood, Chelmsford, Billericay, Romford and Upminster.",
+    "faq": [
+      [
+        "How much is a private GP appointment in Essex?",
+        "A private GP consultation is £135 at our Shenfield clinic. Private prescriptions are £25 per item (£50 for controlled drugs) and free when issued during an appointment. Every price is published on our prices page."
+      ],
+      [
+        "Which parts of Essex do you serve?",
+        "Patients come to us from Brentwood, Shenfield, Hutton, Ingatestone, Billericay, Chelmsford, Romford, Upminster, Basildon and the surrounding villages — and from London, which is around 25 minutes by train."
+      ],
+      [
+        "Do I need to register or be referred?",
+        "No. There is no registration and no membership, and you do not need a referral from your NHS GP for any of our services."
+      ],
+      [
+        "Can I keep my NHS GP?",
+        "Yes, and most of our patients do. With your consent we write to your NHS GP after your appointment so your records stay complete."
+      ],
+      [
+        "Can I claim on my health insurance?",
+        "We are a self-pay clinic, so you pay at the time and we provide a full invoice to submit to your insurer. Many policies reimburse consultations and diagnostics — it is worth checking your cover first."
+      ]
+    ]
+  },
+  "gpshenfield": {
+    "path": "/private-gp-shenfield/",
+    "title": "Private GP in Shenfield — £135, Two Minutes From the Station",
+    "desc": "Your local private GP in Shenfield — £135 per consultation, same-day appointments, children seen. First Floor, 40 Hutton Road, two minutes from Shenfield station.",
+    "faq": [
+      [
+        "Where exactly are you in Shenfield?",
+        "First Floor, 40 Hutton Road, Shenfield, Brentwood CM15 8LB — on the main road through Shenfield, about two minutes’ walk from Shenfield station. Open in Google Maps."
+      ],
+      [
+        "Can I get a same-day appointment?",
+        "Usually yes. We keep slots back each day for urgent problems — call 01277 503 503 early in the morning to secure one."
+      ],
+      [
+        "How much is an appointment?",
+        "A GP consultation is £135. Prescriptions issued during your appointment are free; repeat prescriptions outside an appointment are £25 per item (£50 for controlled drugs)."
+      ],
+      [
+        "Do you see children?",
+        "Yes, we see children of all ages, and a parent or guardian should attend with them."
+      ],
+      [
+        "Is there parking?",
+        "There is on-street parking on Hutton Road and the nearby residential roads, plus car parks within a short walk. The station car park is also close by."
+      ]
+    ]
+  }
+}
