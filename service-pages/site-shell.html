@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZNKS1Z9ME4"></script>
+    <!-- Analytics remains disabled until the visitor accepts. -->
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-ZNKS1Z9ME4');
+      function gtag(){window.dataLayer.push(arguments);}
+      window['ga-disable-G-ZNKS1Z9ME4'] = true;
+      gtag('consent', 'default', {ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied'});
     </script>
+    <link rel="stylesheet" href="assets/site-privacy.css" />
+    <script src="assets/site-privacy.js" defer></script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
@@ -2499,6 +2500,7 @@
         }
       }
     </style>
+  <noscript><style>.reveal,.reveal-l,.reveal-r,[data-stagger]>*{opacity:1!important;transform:none!important}</style></noscript>
   <!-- PAGE_CANONICAL -->
   </head>
   <body>
@@ -2807,6 +2809,7 @@
               Your specialist skin, hair and family health clinic — trusted
               local doctors at 40 Hutton Road, Shenfield.
             </p>
+            <p class="local-service-note">Serving Shenfield, Brentwood, Chelmsford, Romford, Upminster, Billericay and Southend-on-Sea.</p>
             <a class="cqc-footer-logo" href="https://www.cqc.org.uk/location/1-19882077109" target="_blank" rel="noopener" aria-label="Care Quality Commission — view our regulatory information" style="display: inline-block; margin-top: 18px;">
               <img src="assets/logo/cqc-regulated-white.jpg" alt="Regulated by the Care Quality Commission" width="135" height="64" loading="lazy" style="display: block; width: 135px; height: auto;" />
             </a>
@@ -2889,7 +2892,7 @@
             >© 2026 Aesthetk Ltd · <a href="privacy-policy.html">Privacy</a> ·
             <a href="gdpr-policy.html">GDPR</a> ·
             <a href="terms-of-service.html">Terms</a> ·
-            <a href="cookie-policy.html">Cookies</a> ·
+            <a href="cookie-policy.html">Cookies</a> · <button type="button" class="cookie-settings" data-cookie-settings hidden>Cookie settings</button> ·
             <a href="disclaimer.html">Patient Notice</a></span
           >
         </div>
@@ -3066,6 +3069,7 @@
               if (!e.isIntersecting) return;
               const el = e.target,
                 end = +el.dataset.count;
+              el.textContent = '0';
               let t0 = null;
               const step = (ts) => {
                 if (!t0) t0 = ts;
@@ -3357,10 +3361,10 @@
         womens: {
           k: "Recommended for you",
           t: "Women’s Health Clinic — £135",
-          d: "GP-led specialist clinic covering menopause & HRT (extended consultation £285), contraception & coil fitting, cervical screening, in-clinic gynaecology procedures, pelvic pain and urogynaecology. Coming soon with Miss Srividya Seshadri: consultation £300, follow-up £250, complex gynaecology consultation £400, fertility consultation £300. Packages: recurrent miscarriage from £2,200 (consultation, 3D scan, sperm analysis and female blood testing); PCOS from £800 (consultation, blood testing and scan); pelvic pain/endometriosis from £550 (consultation, scan and blood testing where indicated).",
+          d: "GP-led specialist clinic covering menopause & HRT (extended consultation £285), contraception advice, cervical screening, in-clinic gynaecology procedures, pelvic pain and urogynaecology. Coming soon with Miss Srividya Seshadri: consultation £300, follow-up £250, complex gynaecology consultation £400, fertility consultation £300. Packages: recurrent miscarriage from £2,200 (consultation, 3D scan, sperm analysis and female blood testing); PCOS from £800 (consultation, blood testing and scan); pelvic pain/endometriosis from £550 (consultation, scan and blood testing where indicated).",
           m: [
             "Consultation £135",
-            "Coil fitting from £450 incl. device",
+            "GP-led women’s health care",
             "Specialist gynaecology expertise",
           ],
           link: "/womens-health-essex/",
@@ -3496,7 +3500,7 @@
             "saturday",
             "weekend",
           ],
-          a: `Our opening hours:<ul><li><b>Mon–Fri:</b> 8:00 AM – 6:00 PM</li><li><b>Saturday:</b> 9:00 AM – 1:00 PM</li><li><b>Sunday:</b> Closed</li></ul>`,
+          a: `Please see our <a href="/contact/">contact page for current opening hours</a>, or call <a href="tel:01277503503">01277 503 503</a> to check availability.`,
           c: ["Book an appointment", "Where are you?", "Prices"],
         },
         {
@@ -3648,6 +3652,11 @@
           c: ["Book an appointment", "Prices", "Contact details"],
         },
         {
+          k: ["coil", "iud", "ius", "contraceptive implant", "implant fitting", "implant removal"],
+          a: `We do not offer coil or contraceptive implant procedures at Shenfield Private GP. For information about our available women's health services, <a href="/womens-health-essex/">visit the Women's Health page</a> or call <a href="tel:01277503503">01277 503 503</a>.`,
+          c: ["Women's health", "Prices", "Contact details"],
+        },
+        {
           k: [
             "women",
             "gynae",
@@ -3657,10 +3666,6 @@
             "hrt",
             "hormone",
             "contracept",
-            "coil",
-            "iud",
-            "ius",
-            "implant",
             "pelvic",
             "bleeding",
             "pessary",
@@ -3668,7 +3673,7 @@
             "smear",
             "cervical",
           ],
-          a: `Our <b>GP-led Women's Health Clinic</b> is led by a GP with an Extended Role in Women's Health &amp; Gynaecology. Services include:<ul><li>Menopause &amp; perimenopause care — HRT counselling &amp; prescribing (incl. testosterone expertise)</li><li>Premature ovarian insufficiency</li><li>Abnormal uterine bleeding, pelvic pain &amp; urogynaecology (incl. pessary management)</li><li>Contraception — hormonal coil £550 or copper coil £450 (incl. device), implant £425, coil removal £225</li><li>Cervical screening £295 · swabs £150 · ring pessary £325</li><li>In-clinic procedures — polypectomy £550, vulval biopsy £450, Pipelle biopsy £450</li></ul>GP consultation <b>£135</b> · extended menopause consultation <b>£285</b> (follow-up £185). Coming soon with Miss Srividya Seshadri: consultation £300, follow-up £250, complex gynaecology consultation £400, fertility consultation £300. Packages: recurrent miscarriage from £2,200 (consultation, 3D scan, sperm analysis and female blood testing); PCOS from £800 (consultation, blood testing and scan); pelvic pain/endometriosis from £550 (consultation, scan and blood testing where indicated). <a href="/womens-health-essex/">Read more</a>.`,
+          a: `Our <b>GP-led Women's Health Clinic</b> is led by a GP with an Extended Role in Women's Health &amp; Gynaecology. Services include:<ul><li>Menopause &amp; perimenopause care — HRT counselling &amp; prescribing (incl. testosterone expertise)</li><li>Premature ovarian insufficiency</li><li>Abnormal uterine bleeding, pelvic pain &amp; urogynaecology (incl. pessary management)</li><li>Contraception advice and counselling</li><li>Cervical screening £295 · swabs £150 · ring pessary £325</li><li>In-clinic procedures — polypectomy £550, vulval biopsy £450, Pipelle biopsy £450</li></ul>GP consultation <b>£135</b> · extended menopause consultation <b>£285</b> (follow-up £185). Coming soon with Miss Srividya Seshadri: consultation £300, follow-up £250, complex gynaecology consultation £400, fertility consultation £300. Packages: recurrent miscarriage from £2,200 (consultation, 3D scan, sperm analysis and female blood testing); PCOS from £800 (consultation, blood testing and scan); pelvic pain/endometriosis from £550 (consultation, scan and blood testing where indicated). <a href="/womens-health-essex/">Read more</a>.`,
           c: ["Book an appointment", "Prices", "Meet the doctors"],
         },
         {

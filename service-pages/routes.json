@@ -2,7 +2,7 @@
   "home": {
     "path": "/",
     "title": "Private GP in Brentwood & Shenfield | Shenfield Private GP | Aesthetk by Dr K",
-    "desc": "Private GP appointments from £135 in Shenfield, Brentwood — same-day slots, children seen, no referral needed. Plus mole mapping, dermatology, women's health, ADHD, memory & heart tests."
+    "desc": "Private GP appointments £135, digital mole mapping, menopause, ADHD and memory care in Shenfield, Brentwood. View prices and book online."
   },
   "gp": {
     "path": "/private-gp-brentwood/",
@@ -17,7 +17,7 @@
   "womens": {
     "path": "/womens-health-essex/",
     "title": "Women's Health & Gynaecology in Essex | Consultant-Led, Shenfield",
-    "desc": "Consultant-led women's health in Shenfield, Brentwood. One-stop clinics for endometriosis, miscarriage, menopause, fertility and complex gynaecology, with ultrasound and bloods on site."
+    "desc": "GP-led women's health in Shenfield, Brentwood: menopause, HRT, cervical screening and gynaecology. Consultant clinics coming soon. Book online."
   },
   "mental": {
     "path": "/mental-health-essex/",
@@ -52,7 +52,7 @@
   "contact": {
     "path": "/contact/",
     "title": "Contact & Opening Hours | Shenfield Private GP, Brentwood",
-    "desc": "First Floor, 40 Hutton Road, Shenfield, Brentwood CM15 8LB. Call 01277 503 503. Open Monday to Friday 8am–6pm and Saturday 9am–1pm."
+    "desc": "Contact Shenfield Private GP at First Floor, 40 Hutton Road, Shenfield, Brentwood, Essex CM15 8LB. Call 01277 503 503 or view our opening hours."
   },
   "molemapping": {
     "path": "/mole-mapping-essex/",

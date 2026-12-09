@@ -34,6 +34,9 @@ jobs:
       - name: Build service pages
         run: python scripts/build_service_pages.py
 
+      - name: Validate blog and SEO output
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+
       - name: Stage public website
         run: python scripts/prepare_site.py
 

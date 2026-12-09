@@ -44,3 +44,23 @@ After deploying this code once, open `https://shenfieldprivategp.com/admin/`. No
 The admin has no separate password database: GitHub controls write permissions. Visitors without a valid token cannot change the site. The admin loads no analytics or third-party JavaScript, sanitises article HTML, and never stores a token in browser storage. Branches requiring pull requests may reject direct publishing; use your repository's review process in that case. Keep the working copy up to date with `git pull` after editing through the admin.
 
 Both `main` and the existing `V2` branch trigger deployment. Publish from one chosen branch consistently to avoid an older branch replacing a newer deployment.
+
+## SEO implementation and remaining account actions
+
+All public pages now have static title/description, one H1, non-www canonical, Open Graph tags, and MedicalClinic JSON-LD. The team page includes eight Physician records drawn from the visible team cards. FAQPage data is generated directly from each page's visible accordion answers, rather than the older separately maintained FAQ metadata. The clinic schema lists the available service pages and links to the existing CQC registration and Doctify profile. No review-star schema is emitted.
+
+The homepage has source-visible stat numbers, a service directory, an address/service-area line, and the official Doctify average-carousel-rating widget supplied by the clinic. Container ID `09svhqjb` is used consistently by the iframe and the official auto-resize plugin. Reviews and ratings are loaded directly from Doctify in its darkNavy theme; no static rating/count or review-star schema is added. A direct profile link remains available if the widget cannot load. The earlier custom review quotations have been removed. Doctify is external embedded content and controls the information and requests within its widget. Profile: https://www.doctify.com/uk/practice/shenfield-private-gp.
+
+Google Analytics uses basic consent mode. Google scripts are not requested before Accept, or after a saved rejection. Visitors can reopen Cookie settings in the footer, reject analytics and clear first-party GA cookies. Choices expire after 180 days. Only page views and booking, phone and email click event names are sent by our code; URLs omit query strings and fragments. No chat messages, form contents or contact values are sent in the custom events. Admin pages do not load Analytics. Analytics is disabled for file:// previews.
+
+`sitemap.xml` includes the main, blog and five legal pages. `404.html` is the custom GitHub Pages error page and is noindex. Legacy hash bookmarks are redirected in the browser because fragments never reach the server; the real directory pages do not require an SPA catch-all rewrite. The build and unit tests check these outputs on every deployment.
+
+Still requires the clinic/account owner:
+
+- Deploy the updated files, then verify GA4 Realtime and mark `book_online_click` and `phone_click` as key events. Review Enhanced Measurement settings in GA4; those account settings are not configured by this repository.
+- In Search Console, verify the `shenfieldprivategp.com` domain using Google's exact DNS TXT value and submit `https://shenfieldprivategp.com/sitemap.xml`. Existing HTML verification files are retained, but do not prove the Domain property is verified.
+- At the host/edge or domain forwarding provider for aesthetk.com, create a permanent path/query-preserving redirect to the matching non-www shenfieldprivategp.com URL. Preserve email MX records. That domain is not controlled by this repository.
+- Confirm HTTPS and www-to-non-www redirection in the domain's GitHub Pages/DNS setup, and run the external URL Inspection/Rich Results/PageSpeed checks after deployment.
+- Confirm opening hours: the current Contact page says weekdays 08:00–16:00, while Doctify and the former chatbot say 08:00–18:00. The chatbot now links to Contact instead of repeating conflicting hours; hours and coordinates are omitted from schema until confirmed. Supply the approved Maps coordinates/Business Profile link and the current rating/count if they should be displayed.
+
+No Chelmsford or coil/implant page has been added. Adult ADHD remains £1,875 and child ADHD remains £2,475 as instructed by the clinic. Google Business Profile, directory listings, and clinician-approved new medical articles remain clinic/editorial work, not completed through this code update.
