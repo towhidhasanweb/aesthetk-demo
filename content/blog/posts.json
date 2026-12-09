@@ -1,0 +1,13 @@
+[
+  {
+    "slug": "welcome-to-our-clinic-blog",
+    "title": "Welcome to our clinic blog",
+    "description": "A new place for news, clinic updates and links to information about services at Shenfield Private GP.",
+    "category": "Clinic news",
+    "author": "Shenfield Private GP",
+    "date": "2026-12-09",
+    "status": "published",
+    "image": "assets/img/choose-care.webp",
+    "image_alt": "A welcoming clinic setting"
+  }
+]

@@ -3,7 +3,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
-      - V2  # Change to 'master' if that's your default branch
+      - main
+      - V2
   workflow_dispatch:
 
 permissions:
@@ -33,13 +34,16 @@ jobs:
       - name: Build service pages
         run: python scripts/build_service_pages.py
 
+      - name: Stage public website
+        run: python scripts/prepare_site.py
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
       
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
       
       - name: Deploy to GitHub Pages
         id: deployment
