@@ -2430,77 +2430,12 @@
           display: none;
         }
       }
-      /* Mental Health submenu */
-      nav.menu .mental-menu {
-        position: relative;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-      }
-      nav.menu .mental-submenu {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        z-index: 20;
-        min-width: 170px;
-        padding: 8px;
-        display: none;
-        gap: 6px;
-        background: var(--bg);
-        border: 1px solid var(--line);
-        border-radius: 14px;
-        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
-      }
-      nav.menu .mental-menu:hover > .mental-submenu,
-      nav.menu .mental-menu:focus-within > .mental-submenu {
-        display: grid;
-      }
-      nav.menu .mental-submenu a {
-        display: block;
-      }
-      @media (max-width: 1600px) {
-        nav.menu .mental-submenu {
-          position: static;
-          margin-top: 6px;
-          box-shadow: none;
-        }
-      }
-      /* Tap control for mobile Mental Health navigation. */
-      nav.menu .mental-toggle {
-        display: none;
-      }
-      @media (max-width: 1600px) {
-        nav.menu .mental-menu {
-          display: grid;
-          grid-template-columns: minmax(0, 1fr) 44px;
-          gap: 4px;
-          align-items: center;
-        }
-        nav.menu .mental-toggle {
-          display: block;
-          min-height: 44px;
-          border: 1px solid var(--line);
-          border-radius: 12px;
-          background: var(--bg-3);
-          color: var(--ink);
-          font: inherit;
-          cursor: pointer;
-        }
-        nav.menu .mental-menu > .mental-submenu {
-          grid-column: 1/-1;
-          display: none;
-        }
-        nav.menu .mental-menu.submenu-open > .mental-submenu {
-          display: grid;
-        }
-        nav.menu .mental-toggle[aria-expanded="true"] {
-          transform: rotate(180deg);
-        }
-      }
     </style>
   <noscript><style>.reveal,.reveal-l,.reveal-r,[data-stagger]>*{opacity:1!important;transform:none!important}</style></noscript>
   <link rel="canonical" href="https://shenfieldprivategp.com/mental-capacity-assessment/" />
-  <link rel="stylesheet" href="assets/site-seo.css" />
+  <link rel="stylesheet" href="assets/service-menu.css" />
+<script src="assets/service-menu.js" defer></script>
+<link rel="stylesheet" href="assets/site-seo.css" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Shenfield Private GP" />
 <meta property="og:title" content="Mental Capacity Assessments | Shenfield Private GP" />
@@ -2679,37 +2614,48 @@
             alt="Aesthetk by Dr K — Specialist Skin and Hair Clinic"
           />
         </a>
-        <nav class="menu" id="menu">
-          <a href="/" data-route="home">Home</a>
-          <a href="/private-gp-brentwood/" data-route="gp">Private GP</a>
-          <a href="/womens-health-essex/" data-route="womens">Women's Health</a>
-          <div class="mental-menu">
-            <a href="/mental-health-essex/" data-route="mental">Mental Health</a>
-            <button
-              type="button"
-              class="mental-toggle"
-              aria-label="Toggle Mental Health submenu"
-              aria-expanded="false"
-              aria-controls="mental-submenu"
-              onclick="
-                const expanded = this.getAttribute('aria-expanded') !== 'true';
-                this.setAttribute('aria-expanded', String(expanded));
-                this.parentElement.classList.toggle('submenu-open', expanded);
-              "
-            >
-              &#9662;
-            </button>
-            <div class="mental-submenu" id="mental-submenu">
-              <a href="/mental-health-essex/">Adult</a>
-              <a href="/mental-health-essex/#nd-main">Children</a>
-            </div>
-          </div>
-          <a href="/skin-clinic-brentwood/" data-route="skin">Skin &amp; Aesthetics</a>
-          <a href="/our-team/" data-route="team">Our Team</a>
-          <a href="/prices/" data-route="pricing">Pricing</a>
-          <a href="/blog/" data-route="blog">Blog</a>
-          <a href="/contact/" data-route="contact">Contact</a>
-        </nav>
+        <nav class="menu" id="menu" aria-label="Main navigation"><a href="/" data-route="home">Home</a>
+<div class="nav-service" data-service-group="gp"><div class="nav-service-row"><a href="/private-gp-brentwood/" data-route="gp">Private GP</a><button type="button" class="service-toggle" aria-label="Toggle Private GP services" aria-expanded="false" aria-controls="services-gp"><span aria-hidden="true">▾</span></button></div><div class="service-submenu" id="services-gp">
+<a href="/private-gp-brentwood/">Private GP appointments</a>
+<a href="/private-gp-essex/">Private GP in Essex</a>
+<a href="/private-gp-shenfield/">Private GP in Shenfield</a>
+<a href="/health-check-essex/">Health checks</a>
+<a href="/ear-wax-removal-brentwood/">Ear wax removal</a>
+<a href="/private-gp-brentwood/#gp-surgery">Minor surgery</a>
+<a href="/cardiology-essex/">Cardiology diagnostics</a>
+<a href="/heart-tests-essex/">Heart tests &amp; ECG</a>
+<a href="/weight-loss-injections-brentwood/">Weight management</a>
+<a href="/corporate-health-checks/">Corporate medicals</a>
+</div></div>
+<div class="nav-service" data-service-group="womens"><div class="nav-service-row"><a href="/womens-health-essex/" data-route="womens">Women&#x27;s Health</a><button type="button" class="service-toggle" aria-label="Toggle Women&#x27;s Health services" aria-expanded="false" aria-controls="services-womens"><span aria-hidden="true">▾</span></button></div><div class="service-submenu" id="services-womens">
+<a href="/menopause-clinic-brentwood/">Menopause</a>
+<a href="/recurrent-miscarriage-essex/">Recurrent miscarriage — Coming soon</a>
+<a href="/fertility-clinic-essex/">Fertility — Coming soon</a>
+<a href="/private-smear-test-essex/">Private smear test</a>
+<a href="/womens-health-essex/#wh-main">GP women’s health</a>
+<a href="/womens-health-essex/#wh-onestop">Consultant gynaecology — Coming soon</a>
+</div></div>
+<div class="nav-service" data-service-group="mental"><div class="nav-service-row"><a href="/mental-health-essex/" data-route="mental">Mental Health</a><button type="button" class="service-toggle" aria-label="Toggle Mental Health services" aria-expanded="false" aria-controls="services-mental"><span aria-hidden="true">▾</span></button></div><div class="service-submenu" id="services-mental">
+<a href="/private-psychiatrist-essex/">Adult mental health</a>
+<a href="/adhd-assessment-essex/">Children &amp; ADHD assessments</a>
+<a href="/memory-assessment-essex/">Memory &amp; dementia care</a>
+<a href="/mental-capacity-assessment/">Mental capacity &amp; LPA reports</a>
+</div></div>
+<div class="nav-service" data-service-group="skin"><div class="nav-service-row"><a href="/skin-clinic-brentwood/" data-route="skin">Skin &amp; Aesthetics</a><button type="button" class="service-toggle" aria-label="Toggle Skin &amp; Aesthetics services" aria-expanded="false" aria-controls="services-skin"><span aria-hidden="true">▾</span></button></div><div class="service-submenu" id="services-skin">
+<a href="/mole-mapping-essex/">Digital mole mapping</a>
+<a href="/mole-check-brentwood/">Mole &amp; skin checks</a>
+<a href="/mole-removal-essex/">Mole &amp; cyst removal</a>
+<a href="/skin-tag-removal-brentwood/">Skin tag removal</a>
+<a href="/skin-clinic-brentwood/#sk-derm">General dermatology</a>
+<a href="/skin-clinic-brentwood/#sk-clinic">Aesthetic treatments</a>
+<a href="/skin-clinic-brentwood/#sk-boosters">Skin boosters &amp; fillers</a>
+<a href="/skin-clinic-brentwood/#sk-hyper">Hyperhidrosis</a>
+</div></div>
+<a href="/our-team/" data-route="team">Our Team</a>
+<a href="/prices/" data-route="pricing">Pricing</a>
+<a href="/blog/" data-route="blog">Blog</a>
+<a href="/contact/" data-route="contact">Contact</a>
+</nav>
         <div class="nav-cta">
           <a class="btn btn-outline" href="tel:01277503503">01277 503 503</a>
           <a

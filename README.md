@@ -64,3 +64,11 @@ Still requires the clinic/account owner:
 - Confirm opening hours: the current Contact page says weekdays 08:00–16:00, while Doctify and the former chatbot say 08:00–18:00. The chatbot now links to Contact instead of repeating conflicting hours; hours and coordinates are omitted from schema until confirmed. Supply the approved Maps coordinates/Business Profile link and the current rating/count if they should be displayed.
 
 No Chelmsford or coil/implant page has been added. Adult ADHD remains £1,875 and child ADHD remains £2,475 as instructed by the clinic. Google Business Profile, directory listings, and clinician-approved new medical articles remain clinic/editorial work, not completed through this code update.
+
+## Service dropdowns and the blog directory
+
+`site_navigation.py` defines four compact header dropdowns: Private GP, Women's Health, Mental Health, and Skin & Aesthetics. Parent labels navigate to the overview pages; desktop pointer/keyboard controls and mobile toggle buttons expose the service links. The same menu is built into legal pages without changing their footers.
+
+The welcome blog article keeps its existing layout. Its Explore our services lists come from the same grouping, with a fallback for additional service routes. The `service_directory` flag on this article preserves the directory during admin edits and regenerates the links on every build.
+
+Recurrent miscarriage and fertility now have individual enquiry pages, using the existing consultant descriptions and approved prices. They remain Coming soon; `coming_soon: true` keeps them out of the clinic's active offer catalogue. No new footer items were added and the blog stylesheet was left unchanged.

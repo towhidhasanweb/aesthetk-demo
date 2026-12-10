@@ -8,6 +8,7 @@
     "date": "2026-12-09",
     "status": "published",
     "image": "assets/img/choose-care.webp",
-    "image_alt": "A welcoming clinic setting"
+    "image_alt": "A welcoming clinic setting",
+    "service_directory": true
   }
 ]

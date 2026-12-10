@@ -469,5 +469,17 @@
         "There is on-street parking on Hutton Road and the nearby residential roads, plus car parks within a short walk. The station car park is also close by."
       ]
     ]
+  },
+  "miscarriage": {
+    "path": "/recurrent-miscarriage-essex/",
+    "title": "Recurrent Miscarriage Essex | Shenfield Private GP",
+    "desc": "Recurrent miscarriage investigation and management with Miss Srividya Seshadri, coming soon in Shenfield. Package from £2,200. Enquire with the clinic.",
+    "coming_soon": true
+  },
+  "fertility": {
+    "path": "/fertility-clinic-essex/",
+    "title": "Fertility Clinic Essex | Shenfield Private GP",
+    "desc": "Fertility consultations with Miss Srividya Seshadri, coming soon in Shenfield, Brentwood. Consultation £300. Contact the clinic for updates.",
+    "coming_soon": true
   }
 }

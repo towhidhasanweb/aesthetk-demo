@@ -99,7 +99,7 @@ def faq_schema(source):
 def clinic_schema():
     # Hours, coordinates and rating are deliberately omitted until confirmed.
     routes = json.loads((Path(__file__).resolve().parents[1] / 'service-pages/routes.json').read_text(encoding='utf-8'))
-    services = [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': TITLES.get(key, meta['title']).split(' | ')[0], 'url': ORIGIN + meta['path'], 'provider': {'@id': ORIGIN + '/#clinic'}}} for key, meta in routes.items() if key not in {'home', 'team', 'pricing', 'careers', 'contact', 'gpessex', 'gpshenfield'}]
+    services = [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': TITLES.get(key, meta['title']).split(' | ')[0], 'url': ORIGIN + meta['path'], 'provider': {'@id': ORIGIN + '/#clinic'}}} for key, meta in routes.items() if key not in {'home', 'team', 'pricing', 'careers', 'contact', 'gpessex', 'gpshenfield'} and not meta.get('coming_soon')]
     return {'@context': 'https://schema.org', '@type': 'MedicalClinic', '@id': ORIGIN + '/#clinic',
             'name': 'Shenfield Private GP', 'alternateName': 'Aesthetk by Dr K', 'legalName': 'Aesthetk Ltd',
             'url': ORIGIN + '/', 'telephone': '+44 1277 503503', 'email': 'contact@shenfieldprivategp.com',
@@ -157,6 +157,7 @@ def service_navigation(key, routes):
         'gp': ['gpessex', 'gpshenfield'], 'molemapping': ['molecheck', 'moleremoval'], 'molecheck': ['molemapping', 'skintag'],
         'moleremoval': ['molecheck', 'skintag'], 'skin': ['molemapping', 'moleremoval'], 'womens': ['menopause', 'smear'],
         'menopause': ['womens', 'smear'], 'smear': ['womens', 'menopause'], 'mental': ['psychiatrist', 'memory'],
+        'miscarriage': ['fertility', 'womens'], 'fertility': ['miscarriage', 'womens'],
         'adhd': ['mental', 'psychiatrist'], 'psychiatrist': ['memory', 'capacity'], 'memory': ['capacity', 'psychiatrist'],
         'capacity': ['memory', 'psychiatrist'], 'healthcheck': ['heart', 'gp'], 'heart': ['cardiology', 'healthcheck'],
         'weight': ['healthcheck', 'gp'], 'earwax': ['gp', 'healthcheck'], 'corporate': ['healthcheck', 'molemapping'],
@@ -183,11 +184,16 @@ def head_tags(meta, body, key, team_source, extra=(), image=IMAGE):
 
 
 def update_legal_pages(root, team_source):
+    from site_navigation import render_menu
+    routes = json.loads((root / 'service-pages/routes.json').read_text(encoding='utf-8'))
     legal = {'privacy-policy.html': 'Privacy Policy', 'cookie-policy.html': 'Cookie Policy', 'gdpr-policy.html': 'GDPR Policy', 'terms-of-service.html': 'Terms of Service', 'disclaimer.html': 'Patient Notice'}
     legacy = {'gp': 'private-gp-brentwood', 'skin': 'skin-clinic-brentwood', 'womens': 'womens-health-essex', 'mental': 'mental-health-essex', 'team': 'our-team', 'careers': 'join-our-team', 'cardiology': 'cardiology-essex', 'corporate': 'corporate-health-checks', 'pricing': 'prices', 'contact': 'contact'}
     for filename, name in legal.items():
         path = root / filename
         source = path.read_text(encoding='utf-8')
+        source = re.sub(r'<nav class="menu" id="menu"[^>]*>.*?</nav>', render_menu(routes), source, count=1, flags=re.S)
+        if 'assets/service-menu.js' not in source:
+            source = source.replace('</head>', '<link rel="stylesheet" href="assets/service-menu.css" /><script src="assets/service-menu.js" defer></script></head>', 1)
         source = re.sub(r'<!-- SEO_START -->.*?<!-- SEO_END -->\s*', '', source, flags=re.S)
         source = re.sub(r'<link\s+rel="canonical"[^>]*>\s*', '', source)
         source = re.sub(r'href="index.html#/([a-z]+)"', lambda m: 'href="/' + legacy[m[1]] + '/"' if m[1] in legacy else m[0], source)
@@ -204,6 +210,20 @@ def update_legal_pages(root, team_source):
         if location not in existing:
             entry = ET.SubElement(tree.getroot(), '{' + ns + '}url')
             ET.SubElement(entry, '{' + ns + '}loc').text = location
+    ET.register_namespace('', ns)
+    ET.indent(tree, space='  ')
+    tree.write(root / 'sitemap.xml', encoding='UTF-8', xml_declaration=True)
+
+
+def update_route_sitemap(root, routes):
+    ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+    tree = ET.parse(root / 'sitemap.xml')
+    locations = {node.text for node in tree.findall('.//{' + ns + '}loc')}
+    for meta in routes.values():
+        url = ORIGIN + meta['path']
+        if url not in locations:
+            entry = ET.SubElement(tree.getroot(), '{' + ns + '}url')
+            ET.SubElement(entry, '{' + ns + '}loc').text = url
     ET.register_namespace('', ns)
     ET.indent(tree, space='  ')
     tree.write(root / 'sitemap.xml', encoding='UTF-8', xml_declaration=True)

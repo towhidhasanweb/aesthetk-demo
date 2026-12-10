@@ -4,6 +4,7 @@ from html import escape
 import json
 import re
 from xml.etree import ElementTree as ET
+from site_navigation import blog_services
 
 ORIGIN = 'https://shenfieldprivategp.com'
 NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
@@ -30,6 +31,9 @@ def load_posts(root):
             raise ValueError('Missing blog image: ' + post['image'])
         post = dict(post)
         post['body'] = (root / 'content/blog' / (slug + '.html')).read_text(encoding='utf-8')
+        if post.get('service_directory'):
+            routes = json.loads((root / 'service-pages/routes.json').read_text(encoding='utf-8'))
+            post['body'] = re.sub(r'(<h2>Explore our services</h2>\s*<p>.*?</p>).*?(?=<h2>Plan your visit</h2>)', lambda match: match[1] + '\n' + blog_services(routes) + '\n', post['body'], count=1, flags=re.S)
         if re.search(r'<(?:h1|main)\b', post['body'], re.I):
             raise ValueError('Use h2/h3 inside blog articles: ' + slug)
         post['path'] = '/blog/' + slug + '/'

@@ -7,12 +7,14 @@ import json
 import re
 from build_blog import blog_pages, update_sitemap
 from site_seo import metadata, head_tags, physician_schema, service_navigation
+from site_navigation import render_menu
 
 ROOT = Path(__file__).resolve().parents[1]
 
 def build():
     source = (ROOT / 'service-pages/site-shell.html').read_text(encoding='utf-8')
     routes = json.loads((ROOT / 'service-pages/routes.json').read_text(encoding='utf-8'))
+    source = re.sub(r'<nav class="menu" id="menu"[^>]*>.*?</nav>', render_menu(routes), source, count=1, flags=re.S)
     blog = blog_pages(ROOT)
     routes.update({key: page['meta'] for key, page in blog.items()})
     team_source = (ROOT / 'service-pages/team.html').read_text(encoding='utf-8')
@@ -63,7 +65,8 @@ def build():
     not_found = re.sub(r'<title>.*?</title>', '<title>Page not found | Shenfield Private GP</title>', not_found, count=1, flags=re.S)
     (ROOT / '404.html').write_text(not_found, encoding='utf-8')
     update_sitemap(ROOT, blog)
-    from site_seo import update_legal_pages
+    from site_seo import update_legal_pages, update_route_sitemap
+    update_route_sitemap(ROOT, routes)
     update_legal_pages(ROOT, team_source)
     print('Built ' + str(len(routes)) + ' clean URL pages.')
 

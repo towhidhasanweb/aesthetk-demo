@@ -127,7 +127,7 @@ nav.menu .mental-toggle{display:none}
   nav.menu .mental-toggle[aria-expanded="true"]{transform:rotate(180deg)}
 }
 </style>
-<!-- SEO_START -->
+<link rel="stylesheet" href="assets/service-menu.css" /><script src="assets/service-menu.js" defer></script><!-- SEO_START -->
 <link rel="canonical" href="https://shenfieldprivategp.com/disclaimer.html" />
 <meta name="description" content="Patient Notice for Shenfield Private GP, operated by Aesthetk Ltd at First Floor, 40 Hutton Road, Shenfield, Brentwood, Essex CM15 8LB." />
 <meta property="og:type" content="website" />
@@ -160,24 +160,48 @@ nav.menu .mental-toggle{display:none}
       <span class="lg-div"></span>
       <img class="lg-aes" src="https://aesthetk.com/wp-content/uploads/2024/01/logo-transparency2.png" alt="Aesthetk by Dr K">
     </a>
-    <nav class="menu" id="menu">
-      <a href="index.html">Home</a>
-      <a href="/private-gp-brentwood/">Private GP</a>
-      <a href="/womens-health-essex/">Women's Health</a>
-      <div class="mental-menu">
-            <a href="/mental-health-essex/">Mental Health</a>
-            <button type="button" class="mental-toggle" aria-label="Toggle Mental Health submenu" aria-expanded="false" aria-controls="mental-submenu" onclick="const expanded = this.getAttribute('aria-expanded') !== 'true'; this.setAttribute('aria-expanded', String(expanded)); this.parentElement.classList.toggle('submenu-open', expanded);">&#9662;</button>
-            <div class="mental-submenu" id="mental-submenu">
-              <a href="/mental-health-essex/">Adult</a>
-              <a href="index.html#/mental#nd-main">Children</a>
-            </div>
-          </div>
-      <a href="/skin-clinic-brentwood/">Skin &amp; Aesthetics</a>
-      <a href="/our-team/">Our Team</a>
-      <a href="/prices/">Pricing</a>
-      <a href="blog/">Blog</a>
-      <a href="/contact/">Contact</a>
-    </nav>
+    <nav class="menu" id="menu" aria-label="Main navigation"><a href="/" data-route="home">Home</a>
+<div class="nav-service" data-service-group="gp"><div class="nav-service-row"><a href="/private-gp-brentwood/" data-route="gp">Private GP</a><button type="button" class="service-toggle" aria-label="Toggle Private GP services" aria-expanded="false" aria-controls="services-gp"><span aria-hidden="true">▾</span></button></div><div class="service-submenu" id="services-gp">
+<a href="/private-gp-brentwood/">Private GP appointments</a>
+<a href="/private-gp-essex/">Private GP in Essex</a>
+<a href="/private-gp-shenfield/">Private GP in Shenfield</a>
+<a href="/health-check-essex/">Health checks</a>
+<a href="/ear-wax-removal-brentwood/">Ear wax removal</a>
+<a href="/private-gp-brentwood/#gp-surgery">Minor surgery</a>
+<a href="/cardiology-essex/">Cardiology diagnostics</a>
+<a href="/heart-tests-essex/">Heart tests &amp; ECG</a>
+<a href="/weight-loss-injections-brentwood/">Weight management</a>
+<a href="/corporate-health-checks/">Corporate medicals</a>
+</div></div>
+<div class="nav-service" data-service-group="womens"><div class="nav-service-row"><a href="/womens-health-essex/" data-route="womens">Women&#x27;s Health</a><button type="button" class="service-toggle" aria-label="Toggle Women&#x27;s Health services" aria-expanded="false" aria-controls="services-womens"><span aria-hidden="true">▾</span></button></div><div class="service-submenu" id="services-womens">
+<a href="/menopause-clinic-brentwood/">Menopause</a>
+<a href="/recurrent-miscarriage-essex/">Recurrent miscarriage — Coming soon</a>
+<a href="/fertility-clinic-essex/">Fertility — Coming soon</a>
+<a href="/private-smear-test-essex/">Private smear test</a>
+<a href="/womens-health-essex/#wh-main">GP women’s health</a>
+<a href="/womens-health-essex/#wh-onestop">Consultant gynaecology — Coming soon</a>
+</div></div>
+<div class="nav-service" data-service-group="mental"><div class="nav-service-row"><a href="/mental-health-essex/" data-route="mental">Mental Health</a><button type="button" class="service-toggle" aria-label="Toggle Mental Health services" aria-expanded="false" aria-controls="services-mental"><span aria-hidden="true">▾</span></button></div><div class="service-submenu" id="services-mental">
+<a href="/private-psychiatrist-essex/">Adult mental health</a>
+<a href="/adhd-assessment-essex/">Children &amp; ADHD assessments</a>
+<a href="/memory-assessment-essex/">Memory &amp; dementia care</a>
+<a href="/mental-capacity-assessment/">Mental capacity &amp; LPA reports</a>
+</div></div>
+<div class="nav-service" data-service-group="skin"><div class="nav-service-row"><a href="/skin-clinic-brentwood/" data-route="skin">Skin &amp; Aesthetics</a><button type="button" class="service-toggle" aria-label="Toggle Skin &amp; Aesthetics services" aria-expanded="false" aria-controls="services-skin"><span aria-hidden="true">▾</span></button></div><div class="service-submenu" id="services-skin">
+<a href="/mole-mapping-essex/">Digital mole mapping</a>
+<a href="/mole-check-brentwood/">Mole &amp; skin checks</a>
+<a href="/mole-removal-essex/">Mole &amp; cyst removal</a>
+<a href="/skin-tag-removal-brentwood/">Skin tag removal</a>
+<a href="/skin-clinic-brentwood/#sk-derm">General dermatology</a>
+<a href="/skin-clinic-brentwood/#sk-clinic">Aesthetic treatments</a>
+<a href="/skin-clinic-brentwood/#sk-boosters">Skin boosters &amp; fillers</a>
+<a href="/skin-clinic-brentwood/#sk-hyper">Hyperhidrosis</a>
+</div></div>
+<a href="/our-team/" data-route="team">Our Team</a>
+<a href="/prices/" data-route="pricing">Pricing</a>
+<a href="/blog/" data-route="blog">Blog</a>
+<a href="/contact/" data-route="contact">Contact</a>
+</nav>
     <div class="nav-cta">
       <a class="btn btn-outline" href="tel:01277503503">01277 503 503</a>
       <a class="btn btn-orange" href="https://online-booking.semble.io/?token=5e6d085e959a9197e02e5d5221c11a74d50c9180" target="_blank" rel="noopener">Book Online</a>
