@@ -52,7 +52,7 @@ const fs = require('node:fs');
     const links = await page.locator('.blog-prose a').evaluateAll(nodes => nodes.map(n => new URL(n.href).pathname));
     const routes = JSON.parse(fs.readFileSync('service-pages/routes.json', 'utf8'));
     for (const [key, meta] of Object.entries(routes)) {
-      if (['home', 'team', 'pricing', 'careers', 'contact'].includes(key)) continue;
+      if (['home', 'team', 'pricing', 'careers', 'contact'].includes(key) || meta.location_page) continue;
       assert(links.includes(meta.path), 'Missing blog service link: ' + meta.path);
     }
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);

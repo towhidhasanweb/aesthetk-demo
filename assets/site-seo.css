@@ -3,3 +3,5 @@
 footer .local-service-note{color:inherit;margin-top:12px}
 
 .doctify-widget-wrap{margin-top:28px;border-radius:18px;overflow:hidden;background:#0c172c;padding:16px}.doctify-widget{display:block;width:100%;border:0}@media(max-width:600px){.doctify-widget-wrap{padding:8px}}
+
+.serving-areas a{color:inherit;text-decoration:underline;text-underline-offset:3px}

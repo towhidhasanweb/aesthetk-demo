@@ -13,6 +13,10 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       ['content/blog/' + initial[0].slug + '.html', fs.readFileSync('content/blog/' + initial[0].slug + '.html')],
       [initial[0].image, fs.readFileSync(initial[0].image)]
     ]);
+    for (const post of initial) {
+      initialFiles.set('content/blog/' + post.slug + '.html', fs.readFileSync('content/blog/' + post.slug + '.html'));
+      initialFiles.set(post.image, fs.readFileSync(post.image));
+    }
     const versions = new Map([['head0', initialFiles]]), blobs = new Map(), trees = new Map(), commits = new Map();
     let head = 'head0', sequence = 0, writes = 0, rejectPatch = false;
     const hash = data => require('node:crypto').createHash('sha1').update(data).digest('hex');
@@ -59,6 +63,14 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     await page.locator('#github-token').fill('test-only-token'); await page.locator('#connect').click();
     await page.waitForFunction(() => document.querySelector('#login-panel').hidden);
     assert.equal(await page.locator('#github-token').inputValue(), '');
+    const holiday = initial.find(post => post.slug === 'christmas-new-year-opening-hours-2026-2027');
+    if (holiday) {
+      await page.locator('.post-item').filter({hasText: holiday.title}).click();
+      await page.locator('#body .holiday-hours tbody tr').first().waitFor();
+      assert.equal(await page.locator('#body .holiday-hours tbody tr').count(), 12);
+      assert.equal(await page.locator('#body time').first().getAttribute('datetime'), '2026-12-24');
+      assert.equal(await page.locator('#body thead th').first().getAttribute('scope'), 'col');
+    }
     if (process.env.ADMIN_SCREENSHOT_DIR) {
       await page.locator('.post-item').first().click();
       await page.waitForFunction(() => !document.querySelector('#new-post').disabled);

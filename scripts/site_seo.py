@@ -99,13 +99,13 @@ def faq_schema(source):
 def clinic_schema():
     # Hours, coordinates and rating are deliberately omitted until confirmed.
     routes = json.loads((Path(__file__).resolve().parents[1] / 'service-pages/routes.json').read_text(encoding='utf-8'))
-    services = [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': TITLES.get(key, meta['title']).split(' | ')[0], 'url': ORIGIN + meta['path'], 'provider': {'@id': ORIGIN + '/#clinic'}}} for key, meta in routes.items() if key not in {'home', 'team', 'pricing', 'careers', 'contact', 'gpessex', 'gpshenfield'} and not meta.get('coming_soon')]
+    services = [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': TITLES.get(key, meta['title']).split(' | ')[0], 'url': ORIGIN + meta['path'], 'provider': {'@id': ORIGIN + '/#clinic'}}} for key, meta in routes.items() if key not in {'home', 'team', 'pricing', 'careers', 'contact'} and not meta.get('coming_soon') and not meta.get('location_page')]
     return {'@context': 'https://schema.org', '@type': 'MedicalClinic', '@id': ORIGIN + '/#clinic',
             'name': 'Shenfield Private GP', 'alternateName': 'Aesthetk by Dr K', 'legalName': 'Aesthetk Ltd',
             'url': ORIGIN + '/', 'telephone': '+44 1277 503503', 'email': 'contact@shenfieldprivategp.com',
             'image': ORIGIN + '/' + IMAGE, 'logo': ORIGIN + '/assets/logo/LogoText.webp',
             'address': {'@type': 'PostalAddress', 'streetAddress': 'First Floor, 40 Hutton Road', 'addressLocality': 'Shenfield, Brentwood', 'addressRegion': 'Essex', 'postalCode': 'CM15 8LB', 'addressCountry': 'GB'},
-            'areaServed': ['Shenfield', 'Brentwood', 'Chelmsford', 'Romford', 'Upminster', 'Billericay', 'Southend-on-Sea'],
+            'areaServed': ['Essex', 'Shenfield', 'Brentwood', 'Chelmsford', 'Romford', 'Upminster', 'Billericay'],
             'medicalSpecialty': ['https://schema.org/' + s for s in ['PrimaryCare', 'Dermatology', 'Gynecologic', 'Psychiatric', 'Cardiovascular']],
             'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': 'Clinic services', 'itemListElement': services},
             'sameAs': ['https://www.cqc.org.uk/location/1-19882077109', DOCTIFY]}
@@ -146,7 +146,7 @@ def metadata(key, meta):
 
 def service_navigation(key, routes):
     excluded = {'home', 'team', 'careers', 'contact', 'pricing', 'blog'}
-    service_keys = [name for name in routes if name not in excluded and not name.startswith('blog-')]
+    service_keys = [name for name in routes if name not in excluded and not name.startswith('blog-') and not routes[name].get('location_page')]
     def link(name):
         return '<a href="' + routes[name]['path'] + '">' + escape(TITLES.get(name, routes[name]['title']).split(' | ')[0]) + '</a>'
     if key == 'home':
@@ -154,7 +154,7 @@ def service_navigation(key, routes):
     if key not in service_keys:
         return ''
     related = {
-        'gp': ['gpessex', 'gpshenfield'], 'molemapping': ['molecheck', 'moleremoval'], 'molecheck': ['molemapping', 'skintag'],
+        'gp': ['healthcheck', 'earwax'], 'molemapping': ['molecheck', 'moleremoval'], 'molecheck': ['molemapping', 'skintag'],
         'moleremoval': ['molecheck', 'skintag'], 'skin': ['molemapping', 'moleremoval'], 'womens': ['menopause', 'smear'],
         'menopause': ['womens', 'smear'], 'smear': ['womens', 'menopause'], 'mental': ['psychiatrist', 'memory'],
         'miscarriage': ['fertility', 'womens'], 'fertility': ['miscarriage', 'womens'],
@@ -184,13 +184,17 @@ def head_tags(meta, body, key, team_source, extra=(), image=IMAGE):
 
 
 def update_legal_pages(root, team_source):
-    from site_navigation import render_menu
+    from site_navigation import render_menu, serving_areas
     routes = json.loads((root / 'service-pages/routes.json').read_text(encoding='utf-8'))
     legal = {'privacy-policy.html': 'Privacy Policy', 'cookie-policy.html': 'Cookie Policy', 'gdpr-policy.html': 'GDPR Policy', 'terms-of-service.html': 'Terms of Service', 'disclaimer.html': 'Patient Notice'}
     legacy = {'gp': 'private-gp-brentwood', 'skin': 'skin-clinic-brentwood', 'womens': 'womens-health-essex', 'mental': 'mental-health-essex', 'team': 'our-team', 'careers': 'join-our-team', 'cardiology': 'cardiology-essex', 'corporate': 'corporate-health-checks', 'pricing': 'prices', 'contact': 'contact'}
     for filename, name in legal.items():
         path = root / filename
         source = path.read_text(encoding='utf-8')
+        if 'serving-areas' not in source:
+            source = re.sub(r'(<div class="foot-brand">.*?</p>)', lambda m: m[1] + serving_areas(), source, count=1, flags=re.S)
+        else:
+            source = re.sub(r'<p class="local-service-note serving-areas">.*?</p>', serving_areas(), source, count=1, flags=re.S)
         source = re.sub(r'<nav class="menu" id="menu"[^>]*>.*?</nav>', render_menu(routes), source, count=1, flags=re.S)
         if 'assets/service-menu.js' not in source:
             source = source.replace('</head>', '<link rel="stylesheet" href="assets/service-menu.css" /><script src="assets/service-menu.js" defer></script></head>', 1)

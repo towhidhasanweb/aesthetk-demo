@@ -65,7 +65,7 @@ class SEOTest(unittest.TestCase):
         self.assertIn('£2,475', pricing)
         self.assertNotIn('Contraceptive Implant Insertion', pricing)
         self.assertFalse((ROOT / 'coil-fitting-essex').exists())
-        self.assertFalse((ROOT / 'private-gp-chelmsford').exists())
+        self.assertTrue((ROOT / 'private-gp-chelmsford/index.html').exists())
 
 
 if __name__ == '__main__':

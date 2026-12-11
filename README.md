@@ -72,3 +72,9 @@ No Chelmsford or coil/implant page has been added. Adult ADHD remains £1,875 an
 The welcome blog article keeps its existing layout. Its Explore our services lists come from the same grouping, with a fallback for additional service routes. The `service_directory` flag on this article preserves the directory during admin edits and regenerates the links on every build.
 
 Recurrent miscarriage and fertility now have individual enquiry pages, using the existing consultant descriptions and approved prices. They remain Coming soon; `coming_soon: true` keeps them out of the clinic's active offer catalogue. No new footer items were added and the blog stylesheet was left unchanged.
+
+## Client updates: 11 December 2026
+
+Location pages are now linked through the existing footer's “Serving in and around Essex” sentence. Essex, Shenfield, Brentwood, Chelmsford, Romford, Upminster and Billericay each link to their matching page. Location routes are marked `location_page: true`, keeping them out of dropdown service lists, the blog service directory and the clinic's active service catalogue. The generic GP appointments service link remains. Southend-on-Sea has been removed from the displayed catchment text and clinic schema. The latest request supersedes the earlier instruction not to create a Chelmsford page; each location page explicitly states that appointments take place at the existing Shenfield clinic.
+
+The published Christmas and New Year Opening Hours 2026–2027 post uses the supplied poster unchanged and transcribes all 12 dates into an accessible table. The portrait poster uses `image_fit: contain`, so neither the full article image nor the listing thumbnail crops the timetable. These holiday dates do not change the separate regular-opening-hours confirmation still needed above. The admin preserves tables, captions, column/row scopes and date markup when editing the post.

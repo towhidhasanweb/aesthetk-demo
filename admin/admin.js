@@ -72,14 +72,20 @@
   // Pasted or repository HTML is treated as content, never as executable markup.
   function cleanHTML(input) {
     const parsed = new DOMParser().parseFromString(input, 'text/html');
-    const allowed = new Set(['P', 'DIV', 'SPAN', 'H2', 'H3', 'H4', 'STRONG', 'B', 'EM', 'I', 'U', 'S', 'A', 'UL', 'OL', 'LI', 'BLOCKQUOTE', 'BR', 'HR', 'PRE', 'CODE']);
+    const allowed = new Set(['P', 'DIV', 'SPAN', 'H2', 'H3', 'H4', 'STRONG', 'B', 'EM', 'I', 'U', 'S', 'A', 'UL', 'OL', 'LI', 'BLOCKQUOTE', 'BR', 'HR', 'PRE', 'CODE', 'TABLE', 'CAPTION', 'THEAD', 'TBODY', 'TFOOT', 'TR', 'TH', 'TD', 'TIME']);
     parsed.querySelectorAll('script,style,iframe,object,embed,svg,math,form,input,button,textarea,select,link,meta,base').forEach(node => node.remove());
     function visit(parent) {
       for (const node of [...parent.children]) {
         visit(node);
         if (!allowed.has(node.tagName)) { node.replaceWith(...node.childNodes); continue; }
         const href = node.getAttribute('href');
+        const scope = node.getAttribute('scope');
+        const datetime = node.getAttribute('datetime');
+        const layout = (node.getAttribute('class') || '').split(/\s+/).filter(name => ['holiday-hours', 'holiday-notice'].includes(name));
         [...node.attributes].forEach(attr => node.removeAttribute(attr.name));
+        if (layout.length && node.tagName === 'DIV') node.setAttribute('class', layout.join(' '));
+        if (node.tagName === 'TH' && ['row', 'col', 'rowgroup', 'colgroup'].includes(scope)) node.setAttribute('scope', scope);
+        if (node.tagName === 'TIME' && /^\d{4}-\d{2}-\d{2}$/.test(datetime || '')) node.setAttribute('datetime', datetime);
         if (node.tagName === 'A' && href && /^(https?:\/\/|mailto:|tel:|\/(?!\/)|#)/i.test(href.trim())) {
           node.setAttribute('href', href.trim()); node.setAttribute('rel', 'noopener noreferrer');
         }

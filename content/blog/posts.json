@@ -10,5 +10,17 @@
     "image": "assets/img/choose-care.webp",
     "image_alt": "A welcoming clinic setting",
     "service_directory": true
+  },
+  {
+    "slug": "christmas-new-year-opening-hours-2026-2027",
+    "title": "Christmas and New Year Opening Hours 2026–2027",
+    "description": "Our clinic opening times from 24 December 2026 to 4 January 2027, with holiday contact information and repeat prescription reminders.",
+    "category": "Clinic news",
+    "author": "Shenfield Private GP",
+    "date": "2026-12-11",
+    "status": "published",
+    "image": "assets/img/blog/christmas-new-year-opening-hours-2026-2027.jpeg",
+    "image_alt": "Christmas and New Year opening hours poster supplied by Shenfield Private GP",
+    "image_fit": "contain"
   }
 ]

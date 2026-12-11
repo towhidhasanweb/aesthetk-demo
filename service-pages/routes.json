@@ -441,7 +441,8 @@
         "Can I claim on my health insurance?",
         "We are a self-pay clinic, so you pay at the time and we provide a full invoice to submit to your insurer. Many policies reimburse consultations and diagnostics — it is worth checking your cover first."
       ]
-    ]
+    ],
+    "location_page": true
   },
   "gpshenfield": {
     "path": "/private-gp-shenfield/",
@@ -468,7 +469,8 @@
         "Is there parking?",
         "There is on-street parking on Hutton Road and the nearby residential roads, plus car parks within a short walk. The station car park is also close by."
       ]
-    ]
+    ],
+    "location_page": true
   },
   "miscarriage": {
     "path": "/recurrent-miscarriage-essex/",
@@ -481,5 +483,29 @@
     "title": "Fertility Clinic Essex | Shenfield Private GP",
     "desc": "Fertility consultations with Miss Srividya Seshadri, coming soon in Shenfield, Brentwood. Consultation £300. Contact the clinic for updates.",
     "coming_soon": true
+  },
+  "gpbillericay": {
+    "path": "/private-gp-billericay/",
+    "title": "Private GP for Billericay | Shenfield Private GP",
+    "desc": "Private GP appointments for patients from Billericay at our Shenfield clinic. Consultation £135. View prices, meet the team and book online.",
+    "location_page": true
+  },
+  "gpchelmsford": {
+    "path": "/private-gp-chelmsford/",
+    "title": "Private GP for Chelmsford | Shenfield Private GP",
+    "desc": "Private GP appointments for patients from Chelmsford at our Shenfield clinic. Consultation £135. View prices, meet the team and book online.",
+    "location_page": true
+  },
+  "gpromford": {
+    "path": "/private-gp-romford/",
+    "title": "Private GP for Romford | Shenfield Private GP",
+    "desc": "Private GP appointments for patients from Romford at our Shenfield clinic. Consultation £135. View prices, meet the team and book online.",
+    "location_page": true
+  },
+  "gpupminster": {
+    "path": "/private-gp-upminster/",
+    "title": "Private GP for Upminster | Shenfield Private GP",
+    "desc": "Private GP appointments for patients from Upminster at our Shenfield clinic. Consultation £135. View prices, meet the team and book online.",
+    "location_page": true
   }
 }

@@ -4,8 +4,6 @@ from html import escape
 GROUPS = [
     ('gp', 'Private GP', [
         ('Private GP appointments', '/private-gp-brentwood/'),
-        ('Private GP in Essex', '/private-gp-essex/'),
-        ('Private GP in Shenfield', '/private-gp-shenfield/'),
         ('Health checks', '/health-check-essex/'),
         ('Ear wax removal', '/ear-wax-removal-brentwood/'),
         ('Minor surgery', '/private-gp-brentwood/#gp-surgery'),
@@ -63,7 +61,7 @@ def blog_services(routes):
     # Keep the existing prose/list design: ordinary headings and linked bullets.
     covered = set()
     for key, title, children in GROUPS:
-        entries = [(title + ' overview', routes[key]['path']), *children]
+        entries = children if key == 'gp' else [(title + ' overview', routes[key]['path']), *children]
         items = []
         for label, url in entries:
             if url in covered:
@@ -73,7 +71,15 @@ def blog_services(routes):
         sections.append('<h3>' + escape(title) + '</h3>\n<ul>\n' + '\n'.join(items) + '\n</ul>')
     # New service routes cannot silently disappear from the blog directory.
     excluded = {'home', 'team', 'pricing', 'careers', 'contact'}
-    extra = [(meta['title'].split(' | ')[0], meta['path']) for key, meta in routes.items() if key not in excluded and meta['path'] not in covered]
+    extra = [(meta['title'].split(' | ')[0], meta['path']) for key, meta in routes.items() if key not in excluded and not meta.get('location_page') and meta['path'] not in covered]
     if extra:
         sections.append('<h3>More services</h3><ul>' + ''.join('<li><a href="' + url + '">' + escape(label) + '</a></li>' for label, url in extra) + '</ul>')
     return '\n'.join(sections)
+
+
+def serving_areas():
+    areas = [('Essex', '/private-gp-essex/'), ('Shenfield', '/private-gp-shenfield/'), ('Brentwood', '/private-gp-brentwood/'),
+             ('Chelmsford', '/private-gp-chelmsford/'), ('Romford', '/private-gp-romford/'),
+             ('Upminster', '/private-gp-upminster/'), ('Billericay', '/private-gp-billericay/')]
+    links = ['<a href="' + url + '">' + name + '</a>' for name, url in areas]
+    return '<p class="local-service-note serving-areas">Serving in and around ' + links[0] + ' — ' + ', '.join(links[1:-1]) + ' and ' + links[-1] + '.</p>'

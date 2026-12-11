@@ -50,7 +50,7 @@ def display_date(value):
 def card(post):
     e = escape
     return f'''<article class="blog-card" data-blog-card data-category="{e(post['category'], quote=True)}">
-      <a href="{post['path']}" class="blog-card-image"><img src="{e(post['image'], quote=True)}" alt="{e(post.get('image_alt', post['title']), quote=True)}" loading="lazy" width="640" height="400" /></a>
+      <a href="{post['path']}" class="blog-card-image"><img class="{'blog-image-contain' if post.get('image_fit') == 'contain' else ''}" src="{e(post['image'], quote=True)}" alt="{e(post.get('image_alt', post['title']), quote=True)}" loading="lazy" width="640" height="400" /></a>
       <div class="blog-card-body"><span class="kick blue">{e(post['category'])}</span>
       <p class="blog-meta"><time datetime="{post['date']}">{display_date(post['date'])}</time> · {post['minutes']} min read</p>
       <h2><a href="{post['path']}">{e(post['title'])}</a></h2><p>{e(post['description'])}</p>
@@ -117,7 +117,7 @@ def blog_pages(root):
           <div class="pagehead"><div class="container blog-article-width"><div class="crumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></div>
           <span class="kick blue">{escape(post['category'])}</span><h1>{escape(post['title'])}</h1><p class="sub">{escape(post['description'])}</p>
           <p class="blog-meta">By {escape(post['author'])} · <time datetime="{post['date']}">{display_date(post['date'])}</time> · {post['minutes']} min read</p></div></div>
-          <div class="container blog-article-width"><img class="blog-cover" src="{escape(post['image'], quote=True)}" alt="{escape(post.get('image_alt', post['title']), quote=True)}" width="960" height="600" />
+          <div class="container blog-article-width"><img class="blog-cover {'blog-cover-contain' if post.get('image_fit') == 'contain' else ''}" src="{escape(post['image'], quote=True)}" alt="{escape(post.get('image_alt', post['title']), quote=True)}" width="960" height="600" />
           <div class="blog-prose">{post['body']}</div><p class="blog-back"><a class="btn btn-outline" href="/blog/">← All articles</a></p></div>
           </article>{related_html}</main>'''
         schema = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': post['title'], 'description': post['description'],
