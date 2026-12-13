@@ -44,7 +44,7 @@ class ClientChangesTest(unittest.TestCase):
             '2026-12-24': '8:00am–12pm', '2026-12-25': 'Closed', '2026-12-26': 'Closed',
             '2026-12-27': 'Closed', '2026-12-28': 'Closed (bank holiday)',
             '2026-12-29': '8:00am–4pm', '2026-12-30': '8:00am–4pm', '2026-12-31': '8:00am–4pm',
-            '2027-01-01': 'Closed', '2027-01-02': 'Closed', '2027-01-03': 'Closed', '2027-01-04': '8:00am–4pm',
+            '2027-01-01': 'Closed', '2027-01-02': '9:30am–1pm', '2027-01-03': 'Closed', '2027-01-04': '8:00am–4pm',
         })
         self.assertIn('blog-cover-contain', source)
         self.assertIn('tel:111', source)
@@ -55,6 +55,18 @@ class ClientChangesTest(unittest.TestCase):
         self.assertEqual(post['status'], 'published')
         self.assertEqual(post['image_fit'], 'contain')
         self.assertTrue((ROOT / post['image']).is_file())
+        self.assertTrue(post['image'].endswith('-updated.jpeg'))
+        self.assertEqual(post['updated'], '2026-12-13')
+
+    def test_holiday_announcement(self):
+        destination = '/blog/christmas-new-year-opening-hours-2026-2027/'
+        for filename in ['index.html', '404.html', 'privacy-policy.html', 'cookie-policy.html', 'gdpr-policy.html', 'terms-of-service.html', 'disclaimer.html']:
+            source = (ROOT / filename).read_text(encoding='utf-8')
+            notices = DOM(source).root.find(lambda node: has_class(node, 'holiday-announcement'))
+            self.assertEqual(len(notices), 2, filename)
+            for notice in notices:
+                self.assertEqual(notice.attrs['href'], destination)
+                self.assertEqual(notice.text(), 'New- See Christmas and New Year’s opening hours, in blog section.')
 
 
 if __name__ == '__main__':
