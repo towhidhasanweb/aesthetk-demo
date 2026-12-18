@@ -11,7 +11,7 @@ DOCTIFY = 'https://www.doctify.com/uk/practice/shenfield-private-gp'
 IMAGE = 'assets/img/choose-care.webp'
 TITLES = {
     'home': 'Private GP in Shenfield, Brentwood | Shenfield Private GP',
-    'gp': 'Private GP Brentwood, £135 | Shenfield Private GP',
+    'gp': 'Private GP Brentwood, £145 | Shenfield Private GP',
     'skin': 'Skin Clinic Brentwood | Shenfield Private GP',
     'womens': "Women's Health & Gynaecology | Shenfield Private GP",
     'mental': 'Mental Health Essex | Shenfield Private GP',
