@@ -184,17 +184,14 @@ def head_tags(meta, body, key, team_source, extra=(), image=IMAGE):
 
 
 def update_legal_pages(root, team_source):
-    from site_navigation import render_menu, serving_areas
+    from site_layout import sync_legal_layout
+    from site_navigation import render_menu
     routes = json.loads((root / 'service-pages/routes.json').read_text(encoding='utf-8'))
     legal = {'privacy-policy.html': 'Privacy Policy', 'cookie-policy.html': 'Cookie Policy', 'gdpr-policy.html': 'GDPR Policy', 'terms-of-service.html': 'Terms of Service', 'disclaimer.html': 'Patient Notice'}
     legacy = {'gp': 'private-gp-brentwood', 'skin': 'skin-clinic-brentwood', 'womens': 'womens-health-essex', 'mental': 'mental-health-essex', 'team': 'our-team', 'careers': 'join-our-team', 'cardiology': 'cardiology-essex', 'corporate': 'corporate-health-checks', 'pricing': 'prices', 'contact': 'contact'}
     for filename, name in legal.items():
         path = root / filename
-        source = path.read_text(encoding='utf-8')
-        if 'serving-areas' not in source:
-            source = re.sub(r'(<div class="foot-brand">.*?</p>)', lambda m: m[1] + serving_areas(), source, count=1, flags=re.S)
-        else:
-            source = re.sub(r'<p class="local-service-note serving-areas">.*?</p>', serving_areas(), source, count=1, flags=re.S)
+        source = sync_legal_layout(path.read_text(encoding='utf-8'), root)
         source = re.sub(r'<nav class="menu" id="menu"[^>]*>.*?</nav>', render_menu(routes), source, count=1, flags=re.S)
         if 'assets/service-menu.js' not in source:
             source = source.replace('</head>', '<link rel="stylesheet" href="assets/service-menu.css" /><script src="assets/service-menu.js" defer></script></head>', 1)

@@ -3,6 +3,14 @@ Doctors website Updated
 
 ## Service pages
 
+### Edit the header and footer once
+
+- Header and scrolling announcements: `service-pages/partials/header.html`
+- Footer: `service-pages/partials/footer.html`
+- Service dropdown links: `scripts/site_navigation.py`
+
+Edit these source files, not the generated page copies. Push to GitHub and the existing deployment workflow automatically rebuilds every service, blog, legal and error page using the shared layout. To preview locally, run `python scripts/build_service_pages.py` first, then open the generated pages. No browser-side fetch or extra hosting is needed.
+
 Clean URLs are served by real directory `index.html` files, including direct visits and refreshes on static hosting. Each generated HTML contains exactly one main page and one H1. Shared layout, styles and scripts are maintained in `service-pages/site-shell.html`. All page content, including the homepage, is maintained in `service-pages/*.html`, and URL/title/description/FAQ metadata is in `service-pages/routes.json`. The root `index.html` and URL directory files are generated; edit the templates rather than these outputs.
 
 After changing the shared site or a service template, run:

@@ -12,7 +12,8 @@ from site_navigation import render_menu
 ROOT = Path(__file__).resolve().parents[1]
 
 def build():
-    source = (ROOT / 'service-pages/site-shell.html').read_text(encoding='utf-8')
+    from site_layout import render_shell
+    source = render_shell(ROOT)
     routes = json.loads((ROOT / 'service-pages/routes.json').read_text(encoding='utf-8'))
     source = re.sub(r'<nav class="menu" id="menu"[^>]*>.*?</nav>', render_menu(routes), source, count=1, flags=re.S)
     blog = blog_pages(ROOT)
