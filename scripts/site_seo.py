@@ -154,9 +154,10 @@ def service_navigation(key, routes):
     if key not in service_keys:
         return ''
     related = {
-        'gp': ['healthcheck', 'earwax'], 'molemapping': ['molecheck', 'moleremoval'], 'molecheck': ['molemapping', 'skintag'],
-        'moleremoval': ['molecheck', 'skintag'], 'skin': ['molemapping', 'moleremoval'], 'womens': ['menopause', 'smear'],
+        'gp': ['healthcheck', 'earwax', 'scars'], 'molemapping': ['molecheck', 'moleremoval'], 'molecheck': ['molemapping', 'skintag'],
+        'moleremoval': ['molecheck', 'skintag', 'scars'], 'skin': ['molemapping', 'moleremoval', 'scars'], 'womens': ['menopause', 'smear'],
         'menopause': ['womens', 'smear'], 'smear': ['womens', 'menopause'], 'mental': ['psychiatrist', 'memory'],
+        'scars': ['gp', 'skin', 'moleremoval'],
         'miscarriage': ['fertility', 'womens'], 'fertility': ['miscarriage', 'womens'],
         'adhd': ['mental', 'psychiatrist'], 'psychiatrist': ['memory', 'capacity'], 'memory': ['capacity', 'psychiatrist'],
         'capacity': ['memory', 'psychiatrist'], 'healthcheck': ['heart', 'gp'], 'heart': ['cardiology', 'healthcheck'],
@@ -225,6 +226,15 @@ def update_route_sitemap(root, routes):
         if url not in locations:
             entry = ET.SubElement(tree.getroot(), '{' + ns + '}url')
             ET.SubElement(entry, '{' + ns + '}loc').text = url
+    for meta in routes.values():
+        if 'priority' not in meta:
+            continue
+        location = ORIGIN + meta['path']
+        entry = next(node for node in tree.getroot() if node.find('{' + ns + '}loc').text == location)
+        priority = entry.find('{' + ns + '}priority')
+        if priority is None:
+            priority = ET.SubElement(entry, '{' + ns + '}priority')
+        priority.text = str(meta['priority'])
     ET.register_namespace('', ns)
     ET.indent(tree, space='  ')
     tree.write(root / 'sitemap.xml', encoding='UTF-8', xml_declaration=True)

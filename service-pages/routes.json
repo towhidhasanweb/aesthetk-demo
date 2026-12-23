@@ -254,7 +254,7 @@
       ],
       [
         "What tests are used?",
-        "Validated cognitive tools such as ACE-III, MoCA and MMSE, alongside a detailed clinical and medical history, a review of medication, and blood tests where indicated to exclude reversible causes."
+        "Validated cognitive tools such as ACE-III, MoCA and MMSE, alongside a detailed clinical and medical history, a review of medication, and blood tests where indicated to exclude reversible causes. Blood tests and scans are charged separately."
       ],
       [
         "What does the family receive afterwards?",
@@ -507,5 +507,37 @@
     "title": "Private GP for Upminster | Shenfield Private GP",
     "desc": "Private GP appointments for patients from Upminster at our Shenfield clinic. Consultation £145. View prices, meet the team and book online.",
     "location_page": true
+  },
+  "scars": {
+    "path": "/scar-keloid-treatment-essex/",
+    "title": "Scar & Keloid Revision in Essex — Surgeon-Led, From £450",
+    "desc": "Consultant Plastic Surgeon-led scar and keloid treatment in Shenfield, Brentwood — from £450. Keloid and hypertrophic scars, surgical scar revision and steroid injections. No referral needed.",
+    "faq": [
+      [
+        "How much does scar or keloid treatment cost?",
+        "Treatment starts at £450. The exact fee depends on the size, site and number of scars and on the treatment chosen — a steroid injection course and a surgical revision are priced differently. You will be given the full cost in writing after your consultation."
+      ],
+      [
+        "What is the difference between a keloid and a hypertrophic scar?",
+        "A hypertrophic scar is raised and thickened but stays within the boundary of the original wound, and often settles over time. A keloid grows beyond the original wound edges into normal skin, does not settle on its own, and is more likely to return after treatment."
+      ],
+      [
+        "Can a scar be removed completely?",
+        "No — and anyone promising that is not being straight with you. Scar revision replaces a troublesome scar with a finer, flatter, better-positioned one. The aim is meaningful improvement, not disappearance."
+      ],
+      [
+        "Do keloids come back after treatment?",
+        "They can. Keloids have a real recurrence rate, which is why treatment often combines surgical removal with steroid injections and pressure or silicone therapy, and why follow-up matters."
+      ],
+      [
+        "How many sessions will I need?",
+        "Steroid injections are usually given as a course, several weeks apart. A surgical revision is normally a single procedure under local anaesthetic, with follow-up afterwards."
+      ],
+      [
+        "Do I need a GP referral?",
+        "No. You can book a consultation directly — call 01277 503 503 or book online."
+      ]
+    ],
+    "priority": "0.8"
   }
 }

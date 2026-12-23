@@ -5,3 +5,8 @@ footer .local-service-note{color:inherit;margin-top:12px}
 .doctify-widget-wrap{margin-top:28px;border-radius:18px;overflow:hidden;background:#0c172c;padding:16px}.doctify-widget{display:block;width:100%;border:0}@media(max-width:600px){.doctify-widget-wrap{padding:8px}}
 
 .serving-areas a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* Dementia assessment details retain the existing card typography. */
+.pcard .memory-price-details{color:var(--ink-soft);font-size:.85rem;line-height:1.6}
+.memory-price-details p{margin:0 0 8px}.memory-price-details ul{list-style:disc;padding-left:1.25em;margin:8px 0}.memory-price-details a{text-decoration:underline;text-underline-offset:3px}
+.dementia-test h2{margin-bottom:18px}.dementia-test h3{font-size:1.2rem;margin:28px 0 12px}.dementia-visit-list{list-style:disc;padding-left:1.4em;color:var(--ink-soft);line-height:1.8}.dementia-visit-list li+li{margin-top:8px}
